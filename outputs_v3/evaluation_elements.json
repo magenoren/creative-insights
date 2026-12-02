@@ -1,0 +1,21 @@
+{
+ "view": "element (element_effects.csv)",
+ "mae": {
+  "ctr": 0.028,
+  "cvr": 0.0231,
+  "ipm": 0.031,
+  "rpi": 0.025,
+  "rpm": 0.0413
+ },
+ "coverage": {
+  "ctr": 0.459,
+  "cvr": 0.431,
+  "ipm": 0.375,
+  "rpi": 0.821,
+  "rpm": 0.577
+ },
+ "findings": 715,
+ "findings_real": 0.755,
+ "findings_real_when_both_views_agree": 0.85,
+ "true_effects_found": 0.831
+}

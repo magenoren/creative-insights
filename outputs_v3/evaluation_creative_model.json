@@ -1,0 +1,20 @@
+{
+ "view": "creatives with X (attribute_effects.csv)",
+ "mae": {
+  "ctr": 0.0268,
+  "cvr": 0.0312,
+  "ipm": 0.0296,
+  "rpi": 0.0266,
+  "rpm": 0.0318
+ },
+ "coverage": {
+  "ctr": 0.374,
+  "cvr": 0.25,
+  "ipm": 0.374,
+  "rpi": 0.652,
+  "rpm": 0.638
+ },
+ "findings": 922,
+ "findings_real": 0.876,
+ "true_effects_found": 0.846
+}

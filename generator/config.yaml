@@ -1,0 +1,231 @@
+# =====================================================================
+# Synthetic data config — Creative Performance Agent
+# This file IS the ground truth. Analysis code and the agent must
+# never read anything under generator/ or ground_truth/.
+# =====================================================================
+
+seed: 42
+
+period:
+  start: "2026-06-01"
+  end: "2026-08-30"          # 13 full weeks, Monday to Sunday
+  min_creative_days: 30
+
+game:
+  name: "Pilot Rush"
+  description: >
+    Hypercasual flight simulator (Android, US). Short levels: take off,
+    fly through obstacles, land. Monetized by ads only (interstitial + rewarded).
+
+# One CPI-bid creative-testing campaign per network.
+networks:
+  Network_A: {cpi_bid: 0.60}
+  Network_B: {cpi_bid: 0.58}
+
+# ---------------------------------------------------------------------
+# Funnel (before any multipliers). Placement is not modeled.
+#   impression -> watches to 25% (hook) -> ... -> completes (completion)
+#   clicks during the video:   ctr_video per impression,   convert at cvr_video
+#   clicks on the end card:    ctr_endcard per COMPLETED view, convert at cvr_endcard
+#   (the end card is seen only by viewers who complete the video)
+# The MMP reports total installs only; it cannot tell which click converted.
+# ---------------------------------------------------------------------
+funnel:
+  hook: 0.85
+  completion: {30s: 0.62, 60s: 0.52}
+  ctr_video: 0.015
+  ctr_endcard: 0.042
+  cvr_video: 0.40
+  cvr_endcard: {30s: 0.60, 60s: 0.67}    # 60s shows more gameplay before the end card
+
+# Ads-only monetization: D7 revenue = ad impressions x eCPM
+monetization:
+  rewarded_per_install: 7.0       # D7 rewarded ad impressions per install
+  interstitial_per_install: 12.0  # D7 interstitial ad impressions per install
+  ecpm_rewarded: 25.0             # USD per 1,000 impressions
+  ecpm_interstitial: 12.0
+  engagement_cv: 2.5              # spread across users (most churn, few play a lot)
+  ecpm_noise_sd: 0.03
+
+# Creative fatigue: clicks decay with creative age (weeks since its launch)
+fatigue:
+  default_weekly_decay: 0.02
+  by_concept: {crash_compilation: 0.06}   # E10: novelty of fails wears off fast
+
+# Seasonality: multipliers for specific weeks (Monday dates)
+seasonality:
+  "2026-06-29": {ctr: 0.90}      # July 4th week: crowded auctions, distracted users
+  "2026-08-24": {ecpm: 1.08}     # back-to-school ad demand lifts eCPM
+
+# ---------------------------------------------------------------------
+# Creative taxonomy: 3 x 3 x 2 x 3 = 54 creatives (full factorial)
+# ---------------------------------------------------------------------
+creative_attributes:
+  intro:
+    near_crash: "Intro: the plane narrowly avoids a crash in the first 2 seconds."
+    smooth_takeoff: "Intro: a calm, satisfying takeoff with ASMR-style engine sound."
+    challenge_text: "Intro: on-screen text 'Only 1% can land this plane!'."
+  concept:
+    precision_landing: "Concept: skill challenge of landing on tricky runways (aircraft carrier, mountain strip)."
+    crash_compilation: "Concept: compilation of funny, dramatic crash fails."
+    plane_upgrades: "Concept: progression, unlocking and upgrading planes from a small prop plane to a jumbo jet."
+  length:
+    30s: "Length: 30 seconds."
+    60s: "Length: 60 seconds."
+  end_card:
+    gameplay_preview: "Animated loop of core gameplay with an Install button."
+    plane_collection: "Grid of unlockable planes, some locked, with an Install button."
+    score_challenge: "A high score with 'Can you beat this?' and an Install button."
+
+# ---------------------------------------------------------------------
+# Source-app genres: share of apps, plausible Google Play categories,
+# mild baseline multipliers, and name parts for synthetic app names.
+# ---------------------------------------------------------------------
+genres:
+  Match-3:
+    weight: 0.15
+    categories: [Puzzle, Casual]
+    baseline: {ctr: 1.00, cvr: 1.00, arpu: 1.05}
+    name_first: [Jewel, Candy, Gem, Sweet, Cookie, Fruit, Crystal, Toy]
+    name_second: [Crush, Blast, Match, Pop, Mania, Quest, Saga, Legend]
+    store_subtitles: [": Match 3 Puzzle", " - Match 3 Game", ": Puzzle Adventure"]
+  Merge:
+    weight: 0.12
+    categories: [Puzzle, Casual, Simulation]
+    baseline: {ctr: 0.95, cvr: 1.00, arpu: 1.10}
+    name_first: [Merge, Mega Merge, Magic Merge, Merge Master]
+    name_second: [Mansion, Garden, Kingdom, Dragons, Island, Valley, Cafe, Town, Farm, Hotel]
+    store_subtitles: [": Merge Games", " - Merge & Design", ": Merge Puzzle"]
+  RPG:
+    weight: 0.08
+    categories: [Role Playing, Adventure, Strategy]
+    baseline: {ctr: 0.85, cvr: 0.95, arpu: 1.15}
+    name_first: [Shadow, Dragon, Legends of, Eternal, Rise of, Heroes of, Age of]
+    name_second: [Realm, Arena, Valor, Kingdoms, Chronicles, Blades, Titans]
+    store_subtitles: [": Idle RPG", " - Fantasy RPG", ": Hero Wars"]
+  Tycoon:
+    weight: 0.12
+    categories: [Simulation, Strategy, Casual]
+    baseline: {ctr: 0.95, cvr: 1.00, arpu: 1.10}
+    name_first: [Idle, Pizza, Mining, Hotel, Burger, Factory, Bank, Airport]
+    name_second: [Tycoon, Empire, Inc, Manager, Boss, Mogul]
+    store_subtitles: [": Idle Tycoon", " - Business Simulator", ": Money Clicker"]
+  Sandbox:
+    weight: 0.10
+    categories: [Simulation, Adventure, Arcade]
+    baseline: {ctr: 1.10, cvr: 1.00, arpu: 0.90}
+    name_first: [Block, Craft, Pixel, Build, Ragdoll, Mega]
+    name_second: [Craft, Builder, Sandbox, Island, Playground, Box, World]
+    store_subtitles: [": Sandbox Game", " - Build & Explore", ": Open World"]
+  Shooter:
+    weight: 0.10
+    categories: [Action, Arcade]
+    baseline: {ctr: 0.90, cvr: 0.95, arpu: 0.95}
+    name_first: [Sniper, Gun, Zombie, Strike, Squad, Bullet, Shadow]
+    name_second: [Strike, Ops, Shooter, Force, Hunter, Warfare]
+    store_subtitles: [": FPS Shooter", " - Offline Gun Game", ": Sniper 3D"]
+  Casino:
+    weight: 0.08
+    categories: [Casino, Card]
+    baseline: {ctr: 0.75, cvr: 0.90, arpu: 1.20}
+    name_first: [Lucky, Golden, Vegas, Jackpot, Royal, Diamond, Mega]
+    name_second: [Slots, Casino, Spins, Poker, Bingo, Riches]
+    store_subtitles: [": Slot Machines", " - Casino Games", ": Free Slots"]
+  Hypercasual:
+    weight: 0.25
+    categories: [Casual, Arcade, Racing, Sports, Puzzle]
+    baseline: {ctr: 1.00, cvr: 1.00, arpu: 1.00}   # its effect is planted below (E6)
+    name_first: [Stack, Helix, Color, Paper, Rope, Draw, Hole, Ball, Knife, Cube, Water]
+    name_second: [Run, Jump, Rush, Master, Fit, Dash, Twist, Sort, Hit]
+    store_subtitles: [": Fun Casual Game", " - Relaxing Game", ": Tap Game"]
+
+# ---------------------------------------------------------------------
+# Volume and coverage
+# ---------------------------------------------------------------------
+apps:
+  n_large: 100
+  n_small: 500
+  large_target_installs: [260, 560]   # expected installs per app x creative
+  large_observed_range: [200, 600]    # enforced on observed installs
+  small_creative_coverage: 0.5        # share of creatives each small app sees
+  small_installs: {median: 25, sigma: 0.9, cap: 150}
+  network_coverage: {large_both: 0.9, small_both: 0.5}
+  cell_split_alpha: 2.0               # how evenly an app's volume splits over networks
+
+# ---------------------------------------------------------------------
+# Noise layers (standard deviations on the log scale)
+# ---------------------------------------------------------------------
+noise:
+  app_sd:      {ctr: 0.15, cvr: 0.08, arpu: 0.15, completion: 0.05}   # apps differ beyond their genre
+  creative_sd: {ctr: 0.04, cvr: 0.03, arpu: 0.03, completion: 0.04}   # execution quality beyond attributes
+  cell_sd:     {ctr: 0.05, cvr: 0.04, arpu: 0.05, completion: 0.03}   # extra row-level variation
+  cpi_sd: 0.04
+
+# ---------------------------------------------------------------------
+# App-name messiness
+# ---------------------------------------------------------------------
+names:
+  extras: ["2", "3D", Go, Mania, Plus, Deluxe, World, Saga, Story, Classic]
+  extra_prob: 0.3
+  store_subtitle_prob: 0.4            # Sensor Tower shows full store title
+  network_variant_prob: {Network_A: 0.20, Network_B: 0.30}
+  missing_from_sensor_tower: 0.02
+  decoy_apps: 30                      # look-alike apps in Sensor Tower only
+
+# ---------------------------------------------------------------------
+# PLANTED EFFECTS (ground truth). Multipliers on funnel / monetization parts:
+#   hook, completion, ctr_video, ctr_endcard, cvr_video, cvr_endcard,
+#   rewarded, interstitial
+#   shortcuts: ctr = both ctr_*, cvr = both cvr_*, ad_impressions = rewarded + interstitial
+# A rule applies when every key in `when` matches the row.
+# Keys: intro, concept, length, end_card, genre, category, network
+# (E10 fatigue and E11 seasonality are configured above.)
+# ---------------------------------------------------------------------
+planted_effects:
+  - id: E1
+    description: "plane_upgrades players in Merge, Tycoon, RPG watch many more rewarded ads (they upgrade planes with them) -> higher ROAS; plane_upgrades underperforms in Shooter."
+    rules:
+      - when: {concept: plane_upgrades, genre: [Merge, Tycoon, RPG]}
+        multiply: {rewarded: 1.60, interstitial: 1.10}
+      - when: {concept: plane_upgrades, genre: Shooter}
+        multiply: {ctr: 0.80, ad_impressions: 0.85}
+  - id: E2
+    description: "crash_compilation gets many clicks in Hypercasual, Sandbox, Shooter (mostly during the video), but those players churn and watch fewer ads -> lower ROAS."
+    rules:
+      - when: {concept: crash_compilation, genre: [Hypercasual, Sandbox, Shooter]}
+        multiply: {ctr_video: 1.45, ctr_endcard: 1.20, ad_impressions: 0.75}
+  - id: E3
+    description: "60s: Hypercasual viewers drop off before the end card (completion down -> fewer end-card clicks); RPG and Casino players watch to the end and convert better."
+    rules:
+      - when: {length: 60s, genre: Hypercasual}
+        multiply: {completion: 0.60}
+      - when: {length: 60s, genre: [RPG, Casino]}
+        multiply: {completion: 1.15, cvr_endcard: 1.30}
+  - id: E4
+    description: "challenge_text intro doubles curiosity clicks during the video, but they convert at half the rate: CTR up, CVR down, IPM roughly flat."
+    rules:
+      - when: {intro: challenge_text}
+        multiply: {ctr_video: 2.00, cvr_video: 0.50}
+  - id: E5
+    description: "plane_collection end card is clicked and converts better in Merge and Match-3 (collectors)."
+    rules:
+      - when: {end_card: plane_collection, genre: [Merge, Match-3]}
+        multiply: {ctr_endcard: 1.15, cvr_endcard: 1.15}
+  - id: E6
+    description: "Hypercasual source apps: click-happy users (high IPM) who watch few ads (low revenue per install)."
+    rules:
+      - when: {genre: Hypercasual}
+        multiply: {ctr: 1.40, ad_impressions: 0.60}
+  - id: E7
+    description: "Network_B has higher IPM and lower ROAS than Network_A."
+    rules:
+      - when: {network: Network_B}
+        multiply: {ctr: 1.20, ad_impressions: 0.80}
+  - id: E8
+    description: "NULL effect: score_challenge end card performs like the average end card everywhere."
+    rules: []
+  - id: E9
+    description: "VANITY effect: near_crash intro keeps more viewers past the first seconds (hook +12%) but does not change completion, clicks or installs."
+    rules:
+      - when: {intro: near_crash}
+        multiply: {hook: 1.12}

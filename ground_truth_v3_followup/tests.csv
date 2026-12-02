@@ -1,0 +1,78 @@
+week,kind,campaign,geo,network,platform,control,passed
+2025-12-01,screen,android_id_applovin_cpi_20251201,ID,applovin,android,PR_0001,
+2025-12-08,screen,ios_ph_applovin_cpi_20251208,PH,applovin,ios,PR_0003,"PR_0010, PR_0011"
+2025-12-08,validation,android_us_applovin_cpi_20251208,US,applovin,android,PR_0004,PR_0011
+2025-12-15,screen,android_id_mintegral_cpi_20251215,ID,mintegral,android,PR_0005,
+2025-12-22,screen,ios_mx_mintegral_cpi_20251222,MX,mintegral,ios,PR_0001,
+2025-12-29,screen,android_in_unity_cpi_20251229,IN,unity,android,PR_0001,
+2026-01-05,screen,ios_ph_unity_cpi_20260105,PH,unity,ios,PR_0001,"PR_0021, PR_0022"
+2026-01-05,validation,ios_us_applovin_cpi_20260105,US,applovin,ios,PR_0002,
+2026-01-12,screen,android_in_meta_cpi_20260112,IN,meta,android,PR_0011,PR_0025
+2026-01-19,screen,ios_ph_meta_cpi_20260119,PH,meta,ios,PR_0001,"PR_0027, PR_0028"
+2026-01-19,validation,android_us_mintegral_cpi_20260119,US,mintegral,android,PR_0002,"PR_0025, PR_0027"
+2026-01-26,screen,android_in_applovin_cpi_20260126,IN,applovin,android,PR_0001,
+2026-02-02,screen,ios_br_applovin_cpi_20260202,BR,applovin,ios,PR_0025,
+2026-02-02,validation,ios_us_mintegral_cpi_20260202,US,mintegral,ios,PR_0004,PR_0028
+2026-02-09,screen,android_in_mintegral_cpi_20260209,IN,mintegral,android,PR_0022,"PR_0037, PR_0036"
+2026-02-16,screen,ios_ph_mintegral_cpi_20260216,PH,mintegral,ios,PR_0011,"PR_0040, PR_0041"
+2026-02-16,validation,android_us_unity_cpi_20260216,US,unity,android,PR_0025,
+2026-02-23,screen,android_mx_unity_cpi_20260223,MX,unity,android,PR_0011,PR_0044
+2026-03-02,screen,ios_ph_unity_cpi_20260302,PH,unity,ios,PR_0036,"PR_0045, PR_0047"
+2026-03-02,validation,ios_us_unity_cpi_20260302,US,unity,ios,PR_0025,PR_0045
+2026-03-09,screen,android_mx_meta_cpi_20260309,MX,meta,android,PR_0041,PR_0048
+2026-03-16,screen,ios_in_meta_cpi_20260316,IN,meta,ios,PR_0041,"PR_0052, PR_0051"
+2026-03-16,validation,android_us_meta_cpi_20260316,US,meta,android,PR_0027,
+2026-03-23,screen,android_in_applovin_cpi_20260323,IN,applovin,android,PR_0047,PR_0054
+2026-03-30,screen,ios_mx_applovin_cpi_20260330,MX,applovin,ios,PR_0041,"PR_0059, PR_0058"
+2026-03-30,validation,ios_us_meta_cpi_20260330,US,meta,ios,PR_0045,PR_0059
+2026-04-06,screen,android_id_mintegral_cpi_20260406,ID,mintegral,android,PR_0051,PR_0060
+2026-04-13,screen,ios_in_mintegral_cpi_20260413,IN,mintegral,ios,PR_0025,"PR_0065, PR_0064"
+2026-04-13,validation,android_us_applovin_cpi_20260413,US,applovin,android,PR_0045,"PR_0065, PR_0060"
+2026-04-20,screen,android_id_unity_cpi_20260420,ID,unity,android,PR_0058,PR_0068
+2026-04-27,screen,ios_in_unity_cpi_20260427,IN,unity,ios,PR_0060,PR_0069
+2026-04-27,validation,ios_us_applovin_cpi_20260427,US,applovin,ios,PR_0059,
+2026-05-04,screen,android_id_meta_cpi_20260504,ID,meta,android,PR_0060,
+2026-05-11,screen,ios_ph_meta_cpi_20260511,PH,meta,ios,PR_0068,PR_0076
+2026-05-11,validation,android_us_mintegral_cpi_20260511,US,mintegral,android,PR_0060,
+2026-05-18,screen,android_in_applovin_cpi_20260518,IN,applovin,android,PR_0060,
+2026-05-25,screen,ios_mx_applovin_cpi_20260525,MX,applovin,ios,PR_0060,
+2026-05-25,validation,ios_us_mintegral_cpi_20260525,US,mintegral,ios,PR_0060,
+2026-06-01,screen,android_in_mintegral_cpi_20260601,IN,mintegral,android,PR_0076,PR_0085
+2026-06-08,screen,ios_in_mintegral_cpi_20260608,IN,mintegral,ios,PR_0076,PR_0087
+2026-06-08,validation,android_us_unity_cpi_20260608,US,unity,android,PR_0060,PR_0085
+2026-06-15,screen,android_mx_unity_cpi_20260615,MX,unity,android,PR_0076,"PR_0091, PR_0090"
+2026-06-22,screen,ios_br_unity_cpi_20260622,BR,unity,ios,PR_0085,"PR_0094, PR_0093"
+2026-06-22,validation,ios_us_unity_cpi_20260622,US,unity,ios,PR_0060,
+2026-06-29,screen,android_in_meta_cpi_20260629,IN,meta,android,PR_0085,PR_0096
+2026-07-06,screen,ios_br_meta_cpi_20260706,BR,meta,ios,PR_0085,
+2026-07-06,validation,android_us_meta_cpi_20260706,US,meta,android,PR_0085,
+2026-07-13,screen,android_mx_applovin_cpi_20260713,MX,applovin,android,PR_0085,PR_0103
+2026-07-20,screen,ios_in_applovin_cpi_20260720,IN,applovin,ios,PR_0096,
+2026-07-20,validation,ios_us_meta_cpi_20260720,US,meta,ios,PR_0085,
+2026-07-27,screen,android_br_mintegral_cpi_20260727,BR,mintegral,android,PR_0096,"PR_0108, PR_0110"
+2026-08-03,screen,ios_mx_mintegral_cpi_20260803,MX,mintegral,ios,PR_0103,
+2026-08-03,validation,android_us_applovin_cpi_20260803,US,applovin,android,PR_0085,
+2026-08-10,screen,android_ph_unity_cpi_20260810,PH,unity,android,PR_0103,PR_0116
+2026-08-17,screen,ios_id_unity_cpi_20260817,ID,unity,ios,PR_0110,
+2026-08-17,validation,ios_us_applovin_cpi_20260817,US,applovin,ios,PR_0085,
+2026-08-24,screen,android_in_meta_cpi_20260824,IN,meta,android,PR_0110,
+2026-08-31,screen,ios_in_meta_cpi_20260831,IN,meta,ios,PR_0116,PR_0123
+2026-08-31,validation,android_us_mintegral_cpi_20260831,US,mintegral,android,PR_0060,PR_0123
+2026-09-07,screen,android_br_applovin_cpi_20260907,BR,applovin,android,PR_0110,PR_0126
+2026-09-14,screen,ios_mx_applovin_cpi_20260914,MX,applovin,ios,PR_0110,"PR_0129, PR_0131"
+2026-09-14,validation,ios_us_mintegral_cpi_20260914,US,mintegral,ios,PR_0085,
+2026-09-21,screen,android_ph_mintegral_cpi_20260921,PH,mintegral,android,PR_0110,"PR_0134, PR_0132"
+2026-09-28,screen,ios_mx_mintegral_cpi_20260928,MX,mintegral,ios,PR_0110,"PR_0136, PR_0135"
+2026-09-28,validation,android_us_unity_cpi_20260928,US,unity,android,PR_0123,PR_0136
+2026-10-05,screen,android_ph_unity_cpi_20261005,PH,unity,android,PR_0131,PR_0138
+2026-10-12,screen,ios_ph_unity_cpi_20261012,PH,unity,ios,PR_0110,"PR_0141, PR_0143"
+2026-10-12,validation,ios_us_unity_cpi_20261012,US,unity,ios,PR_0123,PR_0141
+2026-10-19,screen,android_in_meta_cpi_20261019,IN,meta,android,PR_0110,PR_0144
+2026-10-26,screen,ios_br_meta_cpi_20261026,BR,meta,ios,PR_0138,"PR_0148, PR_0147"
+2026-10-26,validation,android_us_meta_cpi_20261026,US,meta,android,PR_0136,"PR_0148, PR_0147"
+2026-11-02,screen,android_br_applovin_cpi_20261102,BR,applovin,android,PR_0143,PR_0150
+2026-11-09,screen,ios_mx_applovin_cpi_20261109,MX,applovin,ios,PR_0144,"PR_0153, PR_0154"
+2026-11-09,validation,ios_us_meta_cpi_20261109,US,meta,ios,PR_0141,
+2026-11-16,screen,android_in_mintegral_cpi_20261116,IN,mintegral,android,PR_0144,
+2026-11-23,screen,ios_in_mintegral_cpi_20261123,IN,mintegral,ios,PR_0144,
+2026-11-23,validation,android_us_applovin_cpi_20261123,US,applovin,android,PR_0136,

@@ -1,0 +1,12 @@
+# Exact versions the results in outputs_v3/ were produced with (Python 3.13, Dec 2026).
+# The pipeline is deterministic with these; other versions run fine but shift some numbers slightly.
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+PyYAML==6.0.4
+scipy==1.18.1
+scikit-learn==1.9.1
+RapidFuzz==3.14.7
+openpyxl==3.1.5
+anthropic==2.16.0
+python-dotenv==1.2.4

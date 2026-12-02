@@ -1,0 +1,255 @@
+# =====================================================================
+# Generator v2: one year of UA data for one game, simulated as a studio
+# would run it (tests -> winners -> ROAS campaigns -> target changes).
+# Everything below "PLANTED TRUTH" is hidden from the analysis and agent.
+# =====================================================================
+
+seed: 2026
+start_week: "2025-12-01"     # Monday
+n_weeks: 52
+weekly_budget_usd: 150000    # total ROAS-campaign budget per week (tests come on top)
+min_budget_usd: 500          # no ROAS campaign runs on less per week
+market_roas: 0.40            # market CPMs settle where an average creative earns ~40% D7 ROAS
+
+game:
+  name: "Pilot Rush"
+  description: >
+    Hypercasual flight game, iOS and Android, monetized by ads only
+    (interstitial + rewarded). Revenue = ad impressions x eCPM.
+
+# ---------------------------------------------------------------------
+# Countries: tier, region, iOS share of users, relative ad-inventory volume,
+# Android D7 revenue per install (USD). (cpm: reference only - market CPMs are
+# derived from value, see market_roas.)
+# ---------------------------------------------------------------------
+countries:
+  US:    {tier: T1, region: North America, ios_share: 0.55, volume: 10.0, cpm: 12.0, value: 0.45}
+  UK:    {tier: T1, region: Europe,        ios_share: 0.50, volume: 2.5,  cpm: 9.0,  value: 0.32}
+  CA:    {tier: T1, region: North America, ios_share: 0.50, volume: 1.5,  cpm: 10.0, value: 0.35}
+  AU:    {tier: T1, region: Oceania,       ios_share: 0.50, volume: 1.2,  cpm: 10.0, value: 0.35}
+  DE:    {tier: T1, region: Europe,        ios_share: 0.40, volume: 2.5,  cpm: 9.0,  value: 0.30}
+  FR:    {tier: T1, region: Europe,        ios_share: 0.35, volume: 2.2,  cpm: 7.0,  value: 0.25}
+  JP:    {tier: T1, region: East Asia,     ios_share: 0.65, volume: 3.0,  cpm: 11.0, value: 0.40}
+  KR:    {tier: T1, region: East Asia,     ios_share: 0.30, volume: 1.5,  cpm: 8.0,  value: 0.30}
+  BR:    {tier: T2, region: LATAM,         ios_share: 0.12, volume: 6.0,  cpm: 2.0,  value: 0.060}
+  MX:    {tier: T2, region: LATAM,         ios_share: 0.15, volume: 4.0,  cpm: 2.2,  value: 0.060}
+  ES:    {tier: T2, region: Europe,        ios_share: 0.25, volume: 1.5,  cpm: 3.5,  value: 0.12}
+  IT:    {tier: T2, region: Europe,        ios_share: 0.25, volume: 1.5,  cpm: 3.5,  value: 0.12}
+  TR:    {tier: T2, region: MENA,          ios_share: 0.12, volume: 2.5,  cpm: 1.5,  value: 0.040}
+  IN:    {tier: T3, region: South Asia,    ios_share: 0.04, volume: 12.0, cpm: 0.6,  value: 0.012}
+  PH:    {tier: T3, region: SEA,           ios_share: 0.12, volume: 4.0,  cpm: 0.9,  value: 0.020}
+  ID:    {tier: T3, region: SEA,           ios_share: 0.08, volume: 6.0,  cpm: 0.8,  value: 0.015}
+  VN:    {tier: T3, region: SEA,           ios_share: 0.10, volume: 3.0,  cpm: 0.9,  value: 0.018}
+  TH:    {tier: T3, region: SEA,           ios_share: 0.20, volume: 2.5,  cpm: 1.3,  value: 0.030}
+  EG:    {tier: T3, region: MENA,          ios_share: 0.07, volume: 3.0,  cpm: 0.6,  value: 0.010}
+  PK:    {tier: T3, region: South Asia,    ios_share: 0.05, volume: 3.0,  cpm: 0.5,  value: 0.008}
+  Other: {tier: T3, region: Other,         ios_share: 0.20, volume: 12.0, cpm: 1.5,  value: 0.035}
+
+platform: {ios: {cpm: 1.5, value: 1.7, ctr: 0.90, cvr: 0.95}, android: {cpm: 1.0, value: 1.0, ctr: 1.0, cvr: 1.0}}
+
+# ---------------------------------------------------------------------
+# Networks (per platform where it differs). capacity = share of a country's
+# inventory the network can reach. Mintegral: strongest on iOS.
+# ---------------------------------------------------------------------
+networks:
+  applovin:  {source_apps: true,  can_test: true,  spend_share: 0.35,
+              cpm: {android: 1.00, ios: 1.00}, ctr: 1.10, value: {android: 1.05, ios: 1.05},
+              capacity: {android: 1.0, ios: 1.0}}
+  google:    {source_apps: false, can_test: false, spend_share: 0.20,
+              cpm: {android: 1.25, ios: 1.30}, ctr: 0.90, value: {android: 1.15, ios: 1.10},
+              capacity: {android: 0.9, ios: 0.3}}
+  meta:      {source_apps: false, can_test: true,  spend_share: 0.20,
+              cpm: {android: 1.30, ios: 1.30}, ctr: 0.85, value: {android: 1.10, ios: 1.15},
+              capacity: {android: 0.8, ios: 0.8}}
+  unity:     {source_apps: true,  can_test: true,  spend_share: 0.15,
+              cpm: {android: 0.85, ios: 0.90}, ctr: 1.00, value: {android: 0.95, ios: 0.95},
+              capacity: {android: 0.6, ios: 0.5}}
+  mintegral: {source_apps: true,  can_test: true,  spend_share: 0.10,
+              cpm: {android: 0.65, ios: 0.95}, ctr: 1.15, value: {android: 0.75, ios: 1.15},
+              capacity: {android: 0.5, ios: 1.0}}
+capacity_scale: 9.0e6        # weekly impressions per unit of country volume
+
+# ---------------------------------------------------------------------
+# ROAS campaigns: geo setups and which ones each network x platform runs
+# ---------------------------------------------------------------------
+geo_setups:
+  us:    [US]
+  br:    [BR]
+  t1x:   [UK, CA, AU, DE, FR, JP, KR]
+  latam: [MX]                  # + BR when the network/platform has no BR campaign
+  sea:   [PH, ID, VN, TH]
+  ww:    []                    # every country not covered by the other setups
+campaign_setups:
+  applovin:  {android: [us, br, t1x, latam, sea, ww], ios: [us, br, t1x, latam, sea, ww]}
+  google:    {android: [us, br, t1x, sea, ww],        ios: [us, t1x, latam, ww]}
+  meta:      {android: [us, br, t1x, ww],             ios: [us, t1x, latam, ww]}
+  unity:     {android: [us, t1x, latam, sea, ww],     ios: [us, t1x, sea, ww]}
+  mintegral: {android: [br, latam, sea, ww],          ios: [us, t1x, sea, latam, ww]}
+relaunches:                    # the old campaign stops, a new one (new start date) takes over
+  - {network: applovin, platform: android, setup: us,  week: 22}
+  - {network: meta,     platform: ios,     setup: t1x, week: 30}
+  - {network: unity,    platform: android, setup: ww,  week: 38}
+
+# ---------------------------------------------------------------------
+# UA manager rules (agreed)
+# ---------------------------------------------------------------------
+targets:
+  initial: {us: 45, t1x: 40, br: 35, latam: 35, sea: 35, ww: 35}   # D7 ROAS %, Android
+  ios_bonus: 5
+  band: 0.10            # realized vs target, 2 weeks in a row
+  step: 5
+  floor: 25
+  ceiling: 60
+  learning_weeks: 2
+budget_rule:
+  step: 1.20            # budget-capped AND beating the target by 10% for 2 weeks -> +20% budget
+  demand_vs_budget: 1.1 # market calibration: total demand at targets vs. total budget in week 1
+campaign_creatives:
+  max_active: 6
+  prune_share: 0.03
+  prune_weeks: 3
+tests:
+  networks: [applovin, mintegral, unity, meta]
+  geos: {IN: 0.27, PH: 0.20, MX: 0.15, BR: 0.12, ID: 0.10}       # the rest: T1
+  t1_geos: {US: 0.6, UK: 0.2, CA: 0.2}
+  spend_per_creative: 100
+  new_creatives: 3
+  winner_ipm_ratio: 1.10
+  cpi_guardrail: 1.5    # CPI target = 1.5 x the expected CPI of the test geo
+  variant_share: 0.60
+initial_creatives: 5
+
+# ---------------------------------------------------------------------
+# Creative taxonomy
+# ---------------------------------------------------------------------
+taxonomy:
+  intro:
+    near_crash: "Opens with the plane narrowly avoiding a crash in the first second."
+    smooth_takeoff: "Opens with a calm, satisfying takeoff."
+    challenge_text: "Opens with on-screen text: 'Only 1% can land this plane!'."
+    cockpit_pov: "Opens from the pilot's seat, first-person view."
+    fail_tease: "Opens on a failed landing, then rewinds."
+  concept:
+    precision_landing: "Skill challenge: landing on tricky runways."
+    crash_compilation: "Compilation of funny, dramatic crash fails."
+    plane_upgrades: "Progression: unlocking and upgrading planes."
+    stunt_race: "Racing through rings and stunt courses."
+    rescue_mission: "Story missions: rescuing stranded people by plane."
+  length: {15s: "15-second video.", 30s: "30-second video.", 60s: "60-second video."}
+  end_card:
+    gameplay_preview: "End card: animated gameplay loop."
+    plane_collection: "End card: grid of unlockable planes."
+    score_challenge: "End card: 'Can you beat this score?'."
+    character_cta: "End card: pilot character inviting the player."
+
+# ---------------------------------------------------------------------
+# Source-app inventory (AppLovin, Mintegral, Unity)
+# ---------------------------------------------------------------------
+source_apps:
+  pool_size: 2500
+  membership: {applovin: 0.65, unity: 0.55, mintegral: 0.50}
+  named_per_network: 150       # the rest of the traffic is reported as "other"
+  genres: {Match-3: 0.15, Merge: 0.12, RPG: 0.08, Tycoon: 0.12, Sandbox: 0.10,
+           Shooter: 0.10, Casino: 0.08, Hypercasual: 0.25}
+  categories: {Match-3: [Puzzle, Casual], Merge: [Puzzle, Casual, Simulation],
+               RPG: [Role Playing, Adventure, Strategy], Tycoon: [Simulation, Strategy, Casual],
+               Sandbox: [Simulation, Adventure, Arcade], Shooter: [Action, Arcade],
+               Casino: [Casino, Card], Hypercasual: [Casual, Arcade, Racing, Sports, Puzzle]}
+
+# ---------------------------------------------------------------------
+# Calendar: seasonality and product events (multipliers on cpm, value, ctr)
+# ---------------------------------------------------------------------
+calendar:
+  - {weeks: ["2025-12-01", "2025-12-08"], countries: all, cpm: 1.20, value: 1.15, name: "Holiday season"}
+  - {weeks: ["2025-12-15", "2025-12-22"], countries: all, cpm: 1.35, value: 1.25, name: "Christmas"}
+  - {weeks: ["2026-01-05", "2026-01-12", "2026-01-19", "2026-01-26"], countries: all, cpm: 0.80, value: 0.85, name: "January dip"}
+  - {weeks: ["2026-02-09", "2026-02-16"], countries: [BR], ctr: 0.85, name: "Carnival"}
+  - {weeks: ["2026-02-16", "2026-02-23", "2026-03-02", "2026-03-09", "2026-03-16"], countries: [ID, EG, PK, TR], cpm: 0.90, value: 0.90, ctr: 0.90, name: "Ramadan"}
+  - {weeks: ["2026-04-27", "2026-05-04"], countries: [JP], cpm: 1.10, value: 1.05, name: "Golden Week"}
+  - {weeks: ["2026-11-02", "2026-11-09"], countries: [IN], cpm: 1.20, value: 1.10, name: "Diwali"}
+  - {weeks: ["2026-11-09"], countries: all, cpm: 1.10, name: "Pre-Black Friday"}
+  - {weeks: ["2026-11-16"], countries: all, cpm: 1.20, value: 1.15, name: "Black Friday build-up"}
+  - {weeks: ["2026-11-23"], countries: all, cpm: 1.45, value: 1.30, name: "Black Friday"}
+game_update: {week: "2026-06-01", value: 1.10, name: "Game update 2.0 (better retention)"}
+
+# =====================================================================
+# PLANTED TRUTH (hidden)
+# =====================================================================
+funnel: {ctr: 0.025, cvr: 0.40}                # T1 Android baseline: IPM 10
+tier: {T1: {ctr: 1.0, cvr: 1.0}, T2: {ctr: 1.3, cvr: 1.1}, T3: {ctr: 1.6, cvr: 1.3}}
+auction_sigma: 1.0                             # spread of clearing prices (log scale)
+allocation_beta: 8                             # how strongly networks concentrate spend
+exploration_share: [0.05, 0.10]
+network_value_learning: 0.55                   # share of true user-value differences networks predict
+prediction_noise: 0.35
+network_recalibration: 0.5                     # weekly correction of the campaign-level prediction bias
+revenue_per_user_cv: 2.5
+
+noise:
+  creative_sd: {ctr: 0.08, cvr: 0.05, value: 0.05}
+  app_sd: {ctr: 0.25, value: 0.20}
+  cost_sd: 0.05
+
+fatigue:
+  weekly: {default: 0.02, crash_compilation: 0.05, stunt_race: 0.035}
+  per_billion_impressions: 0.5                 # spend intensity
+
+planted_effects:
+  - id: T1
+    name: "Transfer gap"
+    description: "crash_compilation gets many clicks in cheap geos (wins IPM tests in T3) but brings low-value users in T1."
+    rules:
+      - {when: {concept: crash_compilation, tier: T3}, multiply: {ctr: 1.30, value: 0.95}}
+      - {when: {concept: crash_compilation, tier: T2}, multiply: {ctr: 1.18, value: 0.80}}
+      - {when: {concept: crash_compilation, tier: T1}, multiply: {ctr: 1.06, value: 0.72}}
+  - id: T2
+    name: "Hidden quality"
+    description: "plane_upgrades looks slightly below average on IPM but its users are worth much more, especially in T1. IPM-only tests tend to miss it."
+    rules:
+      - {when: {concept: plane_upgrades}, multiply: {ctr: 0.93}}
+      - {when: {concept: plane_upgrades, tier: T1}, multiply: {value: 1.35}}
+      - {when: {concept: plane_upgrades, tier: T2}, multiply: {value: 1.25}}
+      - {when: {concept: plane_upgrades, tier: T3}, multiply: {value: 1.10}}
+  - id: T3
+    name: "Platform x length"
+    description: "iOS users convert better on 60s videos; on Android 60s loses viewers and 15-30s works best."
+    rules:
+      - {when: {platform: ios, length: 60s}, multiply: {cvr: 1.20}}
+      - {when: {platform: ios, length: 15s}, multiply: {cvr: 0.90}}
+      - {when: {platform: android, length: 60s}, multiply: {cvr: 0.80}}
+      - {when: {platform: android, length: 15s}, multiply: {cvr: 1.03}}
+  - id: T4
+    name: "Network x hook"
+    description: "Meta rewards a strong first-second hook (near_crash intro); Mintegral and Unity hardly react to it."
+    rules:
+      - {when: {intro: near_crash, network: meta}, multiply: {ctr: 1.30}}
+      - {when: {intro: near_crash, network: google}, multiply: {ctr: 1.10}}
+      - {when: {intro: near_crash, network: applovin}, multiply: {ctr: 1.08}}
+  - id: T5
+    name: "Source-app genre x concept"
+    description: "plane_upgrades users from Merge, Tycoon and RPG apps are worth more; crash_compilation gets more clicks in Hypercasual, Sandbox and Shooter apps."
+    rules:
+      - {when: {concept: plane_upgrades, app_genre: [Merge, Tycoon, RPG]}, multiply: {value: 1.30}}
+      - {when: {concept: crash_compilation, app_genre: [Hypercasual, Sandbox, Shooter]}, multiply: {ctr: 1.20}}
+  - id: T6
+    name: "Null effect"
+    description: "The score_challenge end card has no effect anywhere."
+    rules: []
+  - id: T7
+    name: "Vanity effect"
+    description: "challenge_text intro lifts CTR a lot but conversion drops: installs are flat."
+    rules:
+      - {when: {intro: challenge_text}, multiply: {ctr: 1.40, cvr: 0.71}}
+  - id: T8
+    name: "Quiet quality"
+    description: "rescue_mission users are slightly more valuable everywhere."
+    rules:
+      - {when: {concept: rescue_mission}, multiply: {value: 1.08}}
+  - id: T9
+    name: "Fatigue"
+    description: "crash_compilation wears out fastest (5%/week), stunt_race 3.5%/week, others 2%/week; heavy spenders wear out faster."
+    rules: []
+  - id: T10
+    name: "Network allocation bias"
+    description: "Networks predict only 55% of true user-value differences, so they over-fund clicky creatives and under-fund high-value ones."
+    rules: []

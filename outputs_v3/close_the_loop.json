@@ -1,0 +1,69 @@
+{
+ "execution": {
+  "creatives removed (plan)": 54,
+  "creatives added (plan)": 40,
+  "networks with app blocks": 3,
+  "whitelist campaigns launched": 2,
+  "tests run": 9,
+  "briefs produced": 8
+ },
+ "whitelist_campaigns": [
+  {
+   "campaign": "ios_ww-merge-tycoon_applovin_roas_20261130",
+   "pred_roas": "61%",
+   "real_roas": "110%",
+   "budget": "$1,900",
+   "spend": "$1,996",
+   "target": "40%"
+  },
+  {
+   "campaign": "android_ww-merge-tycoon_applovin_roas_20261130",
+   "pred_roas": "44%",
+   "real_roas": "80%",
+   "budget": "$1,800",
+   "spend": "$1,895",
+   "target": "35%"
+  }
+ ],
+ "added": {
+  "n": 23,
+  "median_rpm_index": 1.106,
+  "share_beating_others": 0.652,
+  "median_spend_share": 0.075
+ },
+ "blocks": {
+  "pre_roas": {
+   "with blocks": 0.456,
+   "no blocks (Meta, Google)": 0.339
+  },
+  "post_roas": {
+   "with blocks": 0.438,
+   "no blocks (Meta, Google)": 0.348
+  },
+  "did_points": -0.066,
+  "blocked_spend_share_before": 0.084,
+  "parts_with blocks": {
+   "cpm": 0.15,
+   "ipm": -0.053,
+   "rpi": 0.167
+  },
+  "parts_no blocks (Meta, Google)": {
+   "cpm": 0.04,
+   "ipm": -0.111,
+   "rpi": 0.201
+  }
+ },
+ "briefs": {
+  "screened": 8,
+  "passed": 7,
+  "best_bet_pass_rate": 1.0,
+  "learning_pass_rate": 0.67,
+  "rank_agreement_pred_vs_screen": -0.07
+ },
+ "year_over_year": {
+  "spend_last_year": 249909,
+  "spend_now": 253421,
+  "roas_last_year": 0.433,
+  "roas_now": 0.42
+ }
+}

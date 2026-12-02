@@ -1,0 +1,630 @@
+date_week,action,campaign,network,platform,detail,creative
+2026-11-30,creative_removed,android_br_applovin_roas_20251201,applovin,android,"plan: expected 4-week RPM 0.84x the campaign's best (incl. wear-out, rescue_mission), running 17 weeks, 27% of the campaign's spend",PR_0110
+2026-11-30,creative_removed,android_br_applovin_roas_20251201,applovin,android,"plan: expected 4-week RPM 0.81x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 16% of the campaign's spend",PR_0123
+2026-11-30,creative_removed,android_br_applovin_roas_20251201,applovin,android,"plan: expected 4-week RPM 0.67x the campaign's best (incl. wear-out, crash_compilation), running 6 weeks, 11% of the campaign's spend",PR_0143
+2026-11-30,creative_added,android_br_applovin_roas_20251201,applovin,android,plan: passed a T3/T2 screen; expected 4-week RPM 1.35x the campaign's best,PR_0144
+2026-11-30,creative_added,android_br_applovin_roas_20251201,applovin,android,plan: passed a T3/T2 screen; expected 4-week RPM 1.19x the campaign's best,PR_0150
+2026-11-30,creative_removed,android_br_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, rescue_mission), running 10 weeks, 29% of the campaign's spend",PR_0131
+2026-11-30,creative_removed,android_br_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.59x the campaign's best (incl. wear-out, stunt_race), running 4 weeks, 34% of the campaign's spend",PR_0147
+2026-11-30,creative_added,android_br_google_roas_20251201,google,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.88x the campaign's best,PR_0150
+2026-11-30,creative_added,android_br_google_roas_20251201,google,android,plan: validated in a US test; expected 4-week RPM 0.81x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_br_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.66x the campaign's best (incl. wear-out, crash_compilation), running 6 weeks, 14% of the campaign's spend",PR_0143
+2026-11-30,creative_added,android_br_meta_roas_20251201,meta,android,plan: passed a T3/T2 screen; expected 4-week RPM 1.34x the campaign's best,PR_0144
+2026-11-30,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.76x the campaign's best (incl. wear-out, precision_landing), running 9 weeks, 30% of the campaign's spend",PR_0132
+2026-11-30,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.67x the campaign's best (incl. wear-out, stunt_race), running 4 weeks, 11% of the campaign's spend",PR_0147
+2026-11-30,creative_added,android_br_mintegral_roas_20251201,mintegral,android,plan: passed a T3/T2 screen; expected 4-week RPM 1.13x the campaign's best,PR_0144
+2026-11-30,creative_added,android_br_mintegral_roas_20251201,mintegral,android,plan: validated in a US test; expected 4-week RPM 0.92x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.67x the campaign's best (incl. wear-out, plane_upgrades), running 19 weeks, 26% of the campaign's spend",PR_0103
+2026-11-30,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.55x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 28% of the campaign's spend",PR_0138
+2026-11-30,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.88x the campaign's best,PR_0150
+2026-11-30,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,plan: validated in a US test; expected 4-week RPM 0.81x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_latam_unity_roas_20251201,unity,android,"plan: expected 4-week RPM 0.79x the campaign's best (incl. wear-out, stunt_race), running 4 weeks, 53% of the campaign's spend",PR_0147
+2026-11-30,creative_added,android_latam_unity_roas_20251201,unity,android,plan: passed a T3/T2 screen; expected 4-week RPM 1.34x the campaign's best,PR_0144
+2026-11-30,creative_removed,android_sea_applovin_roas_20251201,applovin,android,"plan: expected 4-week RPM 0.58x the campaign's best (incl. wear-out, stunt_race), running 4 weeks, 41% of the campaign's spend",PR_0147
+2026-11-30,creative_added,android_sea_applovin_roas_20251201,applovin,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.99x the campaign's best,PR_0150
+2026-11-30,creative_removed,android_sea_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.76x the campaign's best (incl. wear-out, precision_landing), running 9 weeks, 13% of the campaign's spend",PR_0132
+2026-11-30,creative_removed,android_sea_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, crash_compilation), running 6 weeks, 8% of the campaign's spend",PR_0143
+2026-11-30,creative_added,android_sea_google_roas_20251201,google,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.99x the campaign's best,PR_0150
+2026-11-30,creative_added,android_sea_google_roas_20251201,google,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.81x the campaign's best,PR_0138
+2026-11-30,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.51x the campaign's best (incl. wear-out, crash_compilation), running 17 weeks, 46% of the campaign's spend",PR_0108
+2026-11-30,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.77x the campaign's best (incl. wear-out, precision_landing), running 11 weeks, 5% of the campaign's spend",PR_0126
+2026-11-30,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,"plan: expected 4-week RPM 0.81x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 7% of the campaign's spend",PR_0138
+2026-11-30,creative_removed,android_sea_unity_roas_20251201,unity,android,"plan: expected 4-week RPM 0.76x the campaign's best (incl. wear-out, rescue_mission), running 10 weeks, 40% of the campaign's spend",PR_0131
+2026-11-30,creative_removed,android_sea_unity_roas_20251201,unity,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, crash_compilation), running 6 weeks, 36% of the campaign's spend",PR_0143
+2026-11-30,creative_added,android_sea_unity_roas_20251201,unity,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.99x the campaign's best,PR_0150
+2026-11-30,creative_added,android_sea_unity_roas_20251201,unity,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.81x the campaign's best,PR_0138
+2026-11-30,creative_removed,android_t1x_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, plane_upgrades), running 24 weeks, 6% of the campaign's spend",PR_0085
+2026-11-30,creative_added,android_t1x_google_roas_20251201,google,android,plan: validated in a US test; expected 4-week RPM 1.33x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_t1x_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.70x the campaign's best (incl. wear-out, plane_upgrades), running 44 weeks, 7% of the campaign's spend",PR_0025
+2026-11-30,creative_removed,android_t1x_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.82x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 5% of the campaign's spend",PR_0123
+2026-11-30,creative_added,android_t1x_meta_roas_20251201,meta,android,plan: validated in a US test; expected 4-week RPM 1.33x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_us_applovin_roas_20260504,applovin,android,"plan: expected 4-week RPM 0.53x the campaign's best (incl. wear-out, plane_upgrades), running 30 weeks, 7% of the campaign's spend",PR_0060
+2026-11-30,creative_removed,android_us_applovin_roas_20260504,applovin,android,"plan: expected 4-week RPM 0.56x the campaign's best (incl. wear-out, plane_upgrades), running 24 weeks, 12% of the campaign's spend",PR_0085
+2026-11-30,creative_removed,android_us_applovin_roas_20260504,applovin,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, plane_upgrades), running 8 weeks, 6% of the campaign's spend",PR_0136
+2026-11-30,creative_removed,android_us_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.82x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 27% of the campaign's spend",PR_0123
+2026-11-30,creative_added,android_us_google_roas_20251201,google,android,plan: validated in a US test; expected 4-week RPM 1.33x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_us_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.70x the campaign's best (incl. wear-out, plane_upgrades), running 44 weeks, 14% of the campaign's spend",PR_0025
+2026-11-30,creative_removed,android_us_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, plane_upgrades), running 24 weeks, 36% of the campaign's spend",PR_0085
+2026-11-30,creative_added,android_us_meta_roas_20251201,meta,android,plan: validated in a US test; expected 4-week RPM 1.33x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_us_unity_roas_20251201,unity,android,"plan: expected 4-week RPM 0.71x the campaign's best (incl. wear-out, plane_upgrades), running 32 weeks, 6% of the campaign's spend",PR_0060
+2026-11-30,creative_removed,android_us_unity_roas_20251201,unity,android,"plan: expected 4-week RPM 0.75x the campaign's best (incl. wear-out, plane_upgrades), running 24 weeks, 26% of the campaign's spend",PR_0085
+2026-11-30,creative_added,android_us_unity_roas_20251201,unity,android,plan: validated in a US test; expected 4-week RPM 1.33x the campaign's best,PR_0148
+2026-11-30,creative_removed,android_ww_applovin_roas_20251201,applovin,android,"plan: expected 4-week RPM 0.63x the campaign's best (incl. wear-out, plane_upgrades), running 19 weeks, 8% of the campaign's spend",PR_0103
+2026-11-30,creative_removed,android_ww_applovin_roas_20251201,applovin,android,"plan: expected 4-week RPM 0.67x the campaign's best (incl. wear-out, rescue_mission), running 17 weeks, 18% of the campaign's spend",PR_0110
+2026-11-30,creative_added,android_ww_applovin_roas_20251201,applovin,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.81x the campaign's best,PR_0138
+2026-11-30,creative_added,android_ww_applovin_roas_20251201,applovin,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.78x the campaign's best,PR_0153
+2026-11-30,creative_removed,android_ww_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.76x the campaign's best (incl. wear-out, rescue_mission), running 10 weeks, 25% of the campaign's spend",PR_0131
+2026-11-30,creative_removed,android_ww_google_roas_20251201,google,android,"plan: expected 4-week RPM 0.81x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 20% of the campaign's spend",PR_0138
+2026-11-30,creative_added,android_ww_google_roas_20251201,google,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.78x the campaign's best,PR_0153
+2026-11-30,creative_added,android_ww_google_roas_20251201,google,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.77x the campaign's best,PR_0126
+2026-11-30,creative_removed,android_ww_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.77x the campaign's best (incl. wear-out, precision_landing), running 11 weeks, 7% of the campaign's spend",PR_0126
+2026-11-30,creative_removed,android_ww_meta_roas_20251201,meta,android,"plan: expected 4-week RPM 0.58x the campaign's best (incl. wear-out, stunt_race), running 4 weeks, 5% of the campaign's spend",PR_0147
+2026-11-30,creative_added,android_ww_meta_roas_20251201,meta,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.81x the campaign's best,PR_0138
+2026-11-30,creative_added,android_ww_meta_roas_20251201,meta,android,plan: passed a T3/T2 screen; expected 4-week RPM 0.78x the campaign's best,PR_0153
+2026-11-30,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,"plan: expected 4-week RPM 0.52x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 35% of the campaign's spend",PR_0138
+2026-11-30,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,plan: passed a T3/T2 screen; expected 4-week RPM 1.00x the campaign's best,PR_0144
+2026-11-30,creative_removed,ios_latam_google_roas_20251201,google,ios,"plan: expected 4-week RPM 0.77x the campaign's best (incl. wear-out, plane_upgrades), running 8 weeks, 30% of the campaign's spend",PR_0135
+2026-11-30,creative_added,ios_latam_google_roas_20251201,google,ios,plan: validated in a US test; expected 4-week RPM 0.97x the campaign's best,PR_0148
+2026-11-30,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,"plan: expected 4-week RPM 0.74x the campaign's best (incl. wear-out, precision_landing), running 9 weeks, 12% of the campaign's spend",PR_0132
+2026-11-30,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,plan: passed a T3/T2 screen; expected 4-week RPM 1.01x the campaign's best,PR_0150
+2026-11-30,creative_removed,ios_sea_unity_roas_20251201,unity,ios,"plan: expected 4-week RPM 0.82x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 15% of the campaign's spend",PR_0123
+2026-11-30,creative_removed,ios_sea_unity_roas_20251201,unity,ios,"plan: expected 4-week RPM 0.74x the campaign's best (incl. wear-out, precision_landing), running 9 weeks, 22% of the campaign's spend",PR_0132
+2026-11-30,creative_removed,ios_sea_unity_roas_20251201,unity,ios,"plan: expected 4-week RPM 0.71x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 28% of the campaign's spend",PR_0138
+2026-11-30,creative_removed,ios_sea_unity_roas_20251201,unity,ios,"plan: expected 4-week RPM 0.64x the campaign's best (incl. wear-out, crash_compilation), running 6 weeks, 17% of the campaign's spend",PR_0143
+2026-11-30,creative_added,ios_sea_unity_roas_20251201,unity,ios,plan: passed a T3/T2 screen; expected 4-week RPM 1.01x the campaign's best,PR_0150
+2026-11-30,creative_added,ios_sea_unity_roas_20251201,unity,ios,plan: passed a T3/T2 screen; expected 4-week RPM 0.98x the campaign's best,PR_0144
+2026-11-30,creative_removed,ios_t1x_meta_roas_20260629,meta,ios,"plan: expected 4-week RPM 0.84x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 21% of the campaign's spend",PR_0123
+2026-11-30,creative_added,ios_t1x_meta_roas_20260629,meta,ios,plan: validated in a US test; expected 4-week RPM 0.95x the campaign's best,PR_0141
+2026-11-30,creative_added,ios_t1x_meta_roas_20260629,meta,ios,plan: validated in a US test; expected 4-week RPM 0.50x the campaign's best,PR_0065
+2026-11-30,creative_removed,ios_t1x_mintegral_roas_20251201,mintegral,ios,"plan: expected 4-week RPM 0.84x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 13% of the campaign's spend",PR_0123
+2026-11-30,creative_added,ios_t1x_unity_roas_20251201,unity,ios,plan: validated in a US test; expected 4-week RPM 1.02x the campaign's best,PR_0148
+2026-11-30,creative_added,ios_us_applovin_roas_20251201,applovin,ios,plan: validated in a US test; expected 4-week RPM 1.02x the campaign's best,PR_0148
+2026-11-30,creative_added,ios_us_meta_roas_20251201,meta,ios,plan: validated in a US test; expected 4-week RPM 1.02x the campaign's best,PR_0148
+2026-11-30,creative_removed,ios_us_mintegral_roas_20251201,mintegral,ios,"plan: expected 4-week RPM 0.84x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 11% of the campaign's spend",PR_0123
+2026-11-30,creative_added,ios_us_mintegral_roas_20251201,mintegral,ios,plan: validated in a US test; expected 4-week RPM 0.95x the campaign's best,PR_0141
+2026-11-30,creative_removed,ios_us_unity_roas_20251201,unity,ios,"plan: expected 4-week RPM 0.84x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 5% of the campaign's spend",PR_0123
+2026-11-30,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,"plan: expected 4-week RPM 0.70x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 41% of the campaign's spend",PR_0138
+2026-11-30,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,plan: validated in a US test; expected 4-week RPM 0.99x the campaign's best,PR_0147
+2026-11-30,creative_removed,ios_ww_meta_roas_20251201,meta,ios,"plan: expected 4-week RPM 0.82x the campaign's best (incl. wear-out, precision_landing), running 11 weeks, 53% of the campaign's spend",PR_0126
+2026-11-30,creative_removed,ios_ww_meta_roas_20251201,meta,ios,"plan: expected 4-week RPM 0.70x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 21% of the campaign's spend",PR_0138
+2026-11-30,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,"plan: expected 4-week RPM 0.61x the campaign's best (incl. wear-out, plane_upgrades), running 22 weeks, 5% of the campaign's spend",PR_0093
+2026-11-30,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,"plan: expected 4-week RPM 0.70x the campaign's best (incl. wear-out, crash_compilation), running 7 weeks, 43% of the campaign's spend",PR_0138
+2026-11-30,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,"plan: expected 4-week RPM 0.63x the campaign's best (incl. wear-out, crash_compilation), running 6 weeks, 22% of the campaign's spend",PR_0143
+2026-11-30,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,plan: validated in a US test; expected 4-week RPM 0.99x the campaign's best,PR_0147
+2026-11-30,creative_removed,ios_ww_unity_roas_20251201,unity,ios,"plan: expected 4-week RPM 0.81x the campaign's best (incl. wear-out, plane_upgrades), running 12 weeks, 20% of the campaign's spend",PR_0123
+2026-11-30,creative_added,ios_ww_unity_roas_20251201,unity,ios,plan: passed a T3/T2 screen; expected 4-week RPM 0.85x the campaign's best,PR_0135
+2026-11-30,campaign_launched,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,"target 40%, budget $1,900/week",
+2026-11-30,whitelist_campaign_launched,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,"plan: 120 apps, $1,900/week, target 40%","PR_0150, PR_0144, PR_0129, PR_0148"
+2026-11-30,campaign_launched,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,"target 35%, budget $1,800/week",
+2026-11-30,whitelist_campaign_launched,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,"plan: 254 apps, $1,800/week, target 35%","PR_0144, PR_0150, PR_0129, PR_0148"
+2026-11-30,apps_blocked,,,,plan: 9 apps blocked on mintegral,
+2026-11-30,apps_blocked,,,,plan: 20 apps blocked on applovin,
+2026-11-30,apps_blocked,,,,plan: 12 apps blocked on unity,
+2026-11-30,test_run,android_us_applovin_cpi_20261130,applovin,android,PLAN T1 VALIDATION in US; control PR_0141; PR_0141 IPM 8.0 CVR 34% RPM $5.29; PR_0107 IPM 8.4 CVR 45% RPM $8.29; PR_0034 IPM 5.2 CVR 43% RPM $5.78,"PR_0141, PR_0107, PR_0034"
+2026-11-30,validation_win,android_us_applovin_cpi_20261130,applovin,android,RPM 1.57x T1 leader,PR_0107
+2026-11-30,validation_win,android_us_applovin_cpi_20261130,applovin,android,RPM 1.09x T1 leader,PR_0034
+2026-11-30,test_run,android_in_unity_cpi_20261130,unity,android,PLAN T3/T2 SCREEN in IN; control PR_0154; PR_0154 IPM 15.2 CVR 28% RPM $0.26; PR_0122 IPM 14.9 CVR 52% RPM $0.27; PR_0138 IPM 21.5 CVR 56% RPM $0.31; PR_0006 IPM 8.5 CVR 54% RPM $0.12,"PR_0154, PR_0122, PR_0138, PR_0006"
+2026-11-30,screen_pass,android_in_unity_cpi_20261130,unity,android,"RPM 1.05x, IPM 0.98x, CVR 1.87x control",PR_0122
+2026-11-30,screen_pass,android_in_unity_cpi_20261130,unity,android,"RPM 1.18x, IPM 1.42x, CVR 2.02x control",PR_0138
+2026-11-30,screen_fail,android_in_unity_cpi_20261130,unity,android,"RPM 0.45x, IPM 0.56x, CVR 1.93x control",PR_0006
+2026-11-30,creative_removed,android_latam_applovin_roas_20251201,applovin,android,under 3% of spend for 3 weeks,PR_0147
+2026-11-30,creative_removed,android_ww_applovin_roas_20251201,applovin,android,under 3% of spend for 3 weeks,PR_0085
+2026-11-30,target_changed,ios_br_applovin_roas_20251201,applovin,ios,"30% -> 25% (realized D7 ROAS 39%, 37%)",
+2026-11-30,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0135
+2026-11-30,target_held,ios_t1x_applovin_roas_20251201,applovin,ios,"beating target 25% but the last cut added no volume (spend $11,951 -> $11,380/week)",
+2026-11-30,target_held,ios_sea_applovin_roas_20251201,applovin,ios,beating target 25% but the last cut added no volume (spend $454 -> $425/week),
+2026-11-30,creative_removed,android_sea_google_roas_20251201,google,android,under 3% of spend for 3 weeks,PR_0147
+2026-11-30,creative_removed,android_ww_google_roas_20251201,google,android,under 3% of spend for 3 weeks,PR_0147
+2026-11-30,target_held,ios_us_google_roas_20251201,google,ios,"beating target 30% but the last cut added no volume (spend $4,140 -> $4,251/week)",
+2026-11-30,creative_removed,ios_us_google_roas_20251201,google,ios,under 3% of spend for 3 weeks,PR_0123
+2026-11-30,creative_removed,ios_ww_google_roas_20251201,google,ios,under 3% of spend for 3 weeks,PR_0132
+2026-11-30,creative_removed,ios_ww_google_roas_20251201,google,ios,under 3% of spend for 3 weeks,PR_0138
+2026-11-30,creative_removed,ios_ww_google_roas_20251201,google,ios,under 3% of spend for 3 weeks,PR_0150
+2026-11-30,target_changed,ios_latam_meta_roas_20251201,meta,ios,"40% -> 35% (realized D7 ROAS 45%, 63%)",
+2026-11-30,creative_removed,ios_latam_meta_roas_20251201,meta,ios,under 3% of spend for 3 weeks,PR_0110
+2026-11-30,target_held,android_sea_unity_roas_20251201,unity,android,beating target 25% but the last cut added no volume (spend $923 -> $888/week),
+2026-11-30,target_held,ios_t1x_unity_roas_20251201,unity,ios,"beating target 30% but the last cut added no volume (spend $4,718 -> $4,671/week)",
+2026-11-30,target_held,android_latam_mintegral_roas_20251201,mintegral,android,beating target 25% but the last cut added no volume (spend $197 -> $189/week),
+2026-11-30,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,under 3% of spend for 3 weeks,PR_0147
+2026-11-30,target_held,android_sea_mintegral_roas_20251201,mintegral,android,beating target 25% but the last cut added no volume (spend $371 -> $358/week),
+2026-11-30,target_changed,ios_us_mintegral_roas_20251201,mintegral,ios,"35% -> 30% (realized D7 ROAS 42%, 62%)",
+2026-11-30,target_held,ios_t1x_mintegral_roas_20251201,mintegral,ios,"beating target 30% but the last cut added no volume (spend $5,942 -> $6,015/week)",
+2026-11-30,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,under 3% of spend for 3 weeks,PR_0144
+2026-11-30,target_held,ios_latam_mintegral_roas_20251201,mintegral,ios,beating target 25% but the last cut added no volume (spend $339 -> $331/week),
+2026-11-30,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,under 3% of spend for 3 weeks,PR_0126
+2026-11-30,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,under 3% of spend for 3 weeks,PR_0131
+2026-11-30,target_held,android_ww_unity_roas_20260824,unity,android,"beating target 25% but the last cut added no volume (spend $2,672 -> $2,537/week)",
+2026-12-07,creative_removed,android_t1x_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0123
+2026-12-07,creative_added,android_t1x_applovin_roas_20251201,applovin,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_us_applovin_roas_20251201,applovin,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_t1x_applovin_roas_20251201,applovin,ios,validated in T1 test,PR_0107
+2026-12-07,creative_removed,android_us_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0148
+2026-12-07,creative_added,android_us_google_roas_20251201,google,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,android_t1x_google_roas_20251201,google,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_us_google_roas_20251201,google,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_t1x_google_roas_20251201,google,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,android_us_meta_roas_20251201,meta,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,android_t1x_meta_roas_20251201,meta,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_us_meta_roas_20251201,meta,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,android_us_unity_roas_20251201,unity,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,android_t1x_unity_roas_20251201,unity,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_us_unity_roas_20251201,unity,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_t1x_unity_roas_20251201,unity,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_us_mintegral_roas_20251201,mintegral,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_t1x_mintegral_roas_20251201,mintegral,ios,validated in T1 test,PR_0107
+2026-12-07,creative_added,android_us_applovin_roas_20260504,applovin,android,validated in T1 test,PR_0107
+2026-12-07,creative_added,ios_t1x_meta_roas_20260629,meta,ios,validated in T1 test,PR_0107
+2026-12-07,creative_removed,android_t1x_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,android_t1x_applovin_roas_20251201,applovin,android,validated in T1 test,PR_0034
+2026-12-07,creative_removed,ios_us_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,ios_us_applovin_roas_20251201,applovin,ios,validated in T1 test,PR_0034
+2026-12-07,creative_removed,ios_t1x_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,ios_t1x_applovin_roas_20251201,applovin,ios,validated in T1 test,PR_0034
+2026-12-07,creative_removed,android_us_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,android_us_google_roas_20251201,google,android,validated in T1 test,PR_0034
+2026-12-07,creative_removed,android_t1x_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,android_t1x_google_roas_20251201,google,android,validated in T1 test,PR_0034
+2026-12-07,creative_added,ios_us_google_roas_20251201,google,ios,validated in T1 test,PR_0034
+2026-12-07,creative_removed,ios_t1x_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,ios_t1x_google_roas_20251201,google,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,android_us_meta_roas_20251201,meta,android,validated in T1 test,PR_0034
+2026-12-07,creative_removed,android_t1x_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,android_t1x_meta_roas_20251201,meta,android,validated in T1 test,PR_0034
+2026-12-07,creative_added,ios_us_meta_roas_20251201,meta,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,android_us_unity_roas_20251201,unity,android,validated in T1 test,PR_0034
+2026-12-07,creative_removed,android_t1x_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,android_t1x_unity_roas_20251201,unity,android,validated in T1 test,PR_0034
+2026-12-07,creative_added,ios_us_unity_roas_20251201,unity,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,ios_t1x_unity_roas_20251201,unity,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,ios_us_mintegral_roas_20251201,mintegral,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,ios_t1x_mintegral_roas_20251201,mintegral,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,android_us_applovin_roas_20260504,applovin,android,validated in T1 test,PR_0034
+2026-12-07,creative_removed,ios_t1x_meta_roas_20260629,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0107
+2026-12-07,creative_added,ios_t1x_meta_roas_20260629,meta,ios,validated in T1 test,PR_0034
+2026-12-07,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,android_sea_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0154
+2026-12-07,creative_added,android_sea_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_ww_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0150
+2026-12-07,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0103
+2026-12-07,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,android_br_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0148
+2026-12-07,creative_added,android_br_google_roas_20251201,google,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_sea_google_roas_20251201,google,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,ios_latam_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0150
+2026-12-07,creative_added,ios_latam_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_br_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,android_ww_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0153
+2026-12-07,creative_added,android_ww_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0144
+2026-12-07,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,android_sea_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0138
+2026-12-07,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_ww_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0122
+2026-12-07,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0122
+2026-12-07,creative_removed,android_br_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,ios_sea_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,android_ww_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,android_sea_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,ios_ww_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-07,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0138
+2026-12-07,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0138
+2026-12-07,test_run,android_in_meta_cpi_20261207,meta,android,PLAN T3/T2 SCREEN in IN; control PR_0154; PR_0154 IPM 12.9 CVR 28% RPM $0.26; PR_0037 IPM 9.8 CVR 53% RPM $0.17; PR_0144 IPM 21.3 CVR 52% RPM $0.37; PR_0008 IPM 5.2 CVR 37% RPM $0.08,"PR_0154, PR_0037, PR_0144, PR_0008"
+2026-12-07,screen_fail,android_in_meta_cpi_20261207,meta,android,"RPM 0.66x, IPM 0.76x, CVR 1.89x control",PR_0037
+2026-12-07,screen_pass,android_in_meta_cpi_20261207,meta,android,"RPM 1.39x, IPM 1.65x, CVR 1.86x control",PR_0144
+2026-12-07,screen_fail,android_in_meta_cpi_20261207,meta,android,"RPM 0.30x, IPM 0.40x, CVR 1.33x control",PR_0008
+2026-12-07,test_run,android_ph-wl_unity_cpi_20261207,unity,android,PLAN WHITELIST SCREEN in PH; control PR_0154; PR_0154 IPM 12.9 CVR 28% RPM $0.41; PR_0144 IPM 16.3 CVR 52% RPM $0.48; PR_0150 IPM 15.9 CVR 56% RPM $0.53,"PR_0154, PR_0144, PR_0150"
+2026-12-07,target_held,android_sea_applovin_roas_20251201,applovin,android,"beating target 25% but the last cut added no volume (spend $1,868 -> $1,515/week)",
+2026-12-07,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0150
+2026-12-07,target_held,ios_latam_applovin_roas_20251201,applovin,ios,beating target 25% but the last cut added no volume (spend $308 -> $271/week),
+2026-12-07,target_held,ios_ww_applovin_roas_20251201,applovin,ios,"beating target 25% but the last cut added no volume (spend $1,798 -> $1,563/week)",
+2026-12-07,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0143
+2026-12-07,creative_removed,ios_us_google_roas_20251201,google,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-07,target_changed,ios_latam_google_roas_20251201,google,ios,"40% -> 35% (realized D7 ROAS 46%, 44%)",
+2026-12-07,creative_removed,android_br_meta_roas_20251201,meta,android,under 3% of spend for 3 weeks,PR_0138
+2026-12-07,target_held,ios_us_unity_roas_20251201,unity,ios,"beating target 55% but the last cut added no volume (spend $2,923 -> $3,048/week)",
+2026-12-07,creative_removed,ios_ww_unity_roas_20251201,unity,ios,under 3% of spend for 3 weeks,PR_0150
+2026-12-07,target_held,android_ww_mintegral_roas_20251201,mintegral,android,"beating target 25% but the last cut added no volume (spend $3,585 -> $3,464/week)",
+2026-12-07,target_held,ios_sea_mintegral_roas_20251201,mintegral,ios,beating target 25% but the last cut added no volume (spend $226 -> $193/week),
+2026-12-07,target_held,ios_ww_mintegral_roas_20251201,mintegral,ios,beating target 25% but the last cut added no volume (spend $956 -> $863/week),
+2026-12-14,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0144
+2026-12-14,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-14,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0144
+2026-12-14,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-14,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0144
+2026-12-14,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0144
+2026-12-14,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0147
+2026-12-14,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0144
+2026-12-14,test_run,ios_us_applovin_cpi_20261214,applovin,ios,PLAN T1 VALIDATION in US; control PR_0141; PR_0141 IPM 10.7 CVR 51% RPM $14.09; PR_0107 IPM 6.7 CVR 42% RPM $10.74,"PR_0141, PR_0107"
+2026-12-14,validation_fail,ios_us_applovin_cpi_20261214,applovin,ios,RPM 0.76x T1 leader,PR_0107
+2026-12-14,creative_produced,,,,brief NEW_01,PR_0162
+2026-12-14,creative_produced,,,,brief NEW_02,PR_0163
+2026-12-14,creative_produced,,,,brief NEW_03,PR_0164
+2026-12-14,test_run,android_in_applovin_cpi_20261214,applovin,android,PLAN T3/T2 SCREEN in IN; control PR_0154; PR_0154 IPM 15.8 CVR 28% RPM $0.34; PR_0162 IPM 24.0 CVR 51% RPM $0.52; PR_0163 IPM 20.7 CVR 50% RPM $0.48; PR_0164 IPM 22.2 CVR 54% RPM $0.41,"PR_0154, PR_0162, PR_0163, PR_0164"
+2026-12-14,screen_pass,android_in_applovin_cpi_20261214,applovin,android,"RPM 1.54x, IPM 1.52x, CVR 1.83x control",PR_0162
+2026-12-14,screen_pass,android_in_applovin_cpi_20261214,applovin,android,"RPM 1.42x, IPM 1.31x, CVR 1.79x control",PR_0163
+2026-12-14,screen_pass,android_in_applovin_cpi_20261214,applovin,android,"RPM 1.21x, IPM 1.40x, CVR 1.94x control",PR_0164
+2026-12-14,creative_produced,,,,brief NEW_04,PR_0165
+2026-12-14,creative_produced,,,,brief NEW_05,PR_0166
+2026-12-14,creative_produced,,,,brief NEW_07,PR_0167
+2026-12-14,test_run,ios_in_unity_cpi_20261214,unity,ios,PLAN T3/T2 SCREEN in IN; control PR_0154; PR_0154 IPM 19.4 CVR 41% RPM $0.55; PR_0165 IPM 20.3 CVR 60% RPM $0.61; PR_0166 IPM 21.3 CVR 60% RPM $0.65; PR_0167 IPM 19.6 CVR 41% RPM $0.49,"PR_0154, PR_0165, PR_0166, PR_0167"
+2026-12-14,screen_pass,ios_in_unity_cpi_20261214,unity,ios,"RPM 1.12x, IPM 1.04x, CVR 1.49x control",PR_0165
+2026-12-14,screen_pass,ios_in_unity_cpi_20261214,unity,ios,"RPM 1.19x, IPM 1.09x, CVR 1.48x control",PR_0166
+2026-12-14,screen_fail,ios_in_unity_cpi_20261214,unity,ios,"RPM 0.89x, IPM 1.01x, CVR 1.00x control",PR_0167
+2026-12-14,target_held,android_br_applovin_roas_20251201,applovin,android,"beating target 25% but the last cut added no volume (spend $1,561 -> $1,656/week)",
+2026-12-14,creative_removed,ios_us_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,creative_removed,ios_t1x_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0093
+2026-12-14,creative_removed,android_br_google_roas_20251201,google,android,under 3% of spend for 3 weeks,PR_0138
+2026-12-14,creative_removed,android_ww_google_roas_20251201,google,android,under 3% of spend for 3 weeks,PR_0154
+2026-12-14,creative_removed,ios_t1x_google_roas_20251201,google,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,creative_removed,android_br_meta_roas_20251201,meta,android,under 3% of spend for 3 weeks,PR_0154
+2026-12-14,target_changed,ios_us_meta_roas_20251201,meta,ios,"40% -> 45% (realized D7 ROAS 31%, 29%)",
+2026-12-14,creative_removed,android_t1x_unity_roas_20251201,unity,android,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,creative_removed,android_sea_unity_roas_20251201,unity,android,under 3% of spend for 3 weeks,PR_0154
+2026-12-14,creative_removed,ios_sea_unity_roas_20251201,unity,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,target_held,ios_us_mintegral_roas_20251201,mintegral,ios,"beating target 30% but the last cut added no volume (spend $6,944 -> $6,842/week)",
+2026-12-14,creative_removed,ios_us_mintegral_roas_20251201,mintegral,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,creative_removed,ios_t1x_mintegral_roas_20251201,mintegral,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-14,target_changed,android_us_applovin_roas_20260504,applovin,android,"55% -> 50% (realized D7 ROAS 67%, 72%)",
+2026-12-14,budget_changed,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,"$1,900 -> $2,280/week (budget-capped, realized D7 ROAS 96%, 114% vs target 40%)",
+2026-12-14,creative_removed,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,under 3% of spend for 3 weeks,PR_0129
+2026-12-14,budget_changed,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,"$1,800 -> $2,160/week (budget-capped, realized D7 ROAS 78%, 86% vs target 35%)",
+2026-12-21,creative_removed,android_br_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0085
+2026-12-21,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_sea_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-21,creative_added,android_sea_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_ww_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-21,creative_added,android_ww_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_sea_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0150
+2026-12-21,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_br_google_roas_20251201,google,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_sea_google_roas_20251201,google,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_latam_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0154
+2026-12-21,creative_added,ios_latam_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_br_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_ww_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0154
+2026-12-21,creative_added,android_ww_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_latam_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0150
+2026-12-21,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_ww_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0138
+2026-12-21,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0138
+2026-12-21,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0131
+2026-12-21,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-21,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_ww_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0103
+2026-12-21,creative_added,android_ww_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0135
+2026-12-21,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-21,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0122
+2026-12-21,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0144
+2026-12-21,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0150
+2026-12-21,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0162
+2026-12-21,creative_removed,android_br_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_latam_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_sea_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_sea_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_ww_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_ww_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_sea_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_br_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_br_google_roas_20251201,google,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_sea_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_sea_google_roas_20251201,google,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_ww_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_latam_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_latam_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_ww_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_added,android_br_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_ww_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_ww_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_latam_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_ww_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_sea_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_sea_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_ww_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_ww_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_ww_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0163
+2026-12-21,creative_removed,android_br_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_latam_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_sea_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_sea_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_ww_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_ww_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_sea_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_br_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_br_google_roas_20251201,google,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_sea_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_sea_google_roas_20251201,google,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_ww_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_latam_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_latam_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_ww_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_br_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0162
+2026-12-21,creative_added,android_br_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_ww_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_ww_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_latam_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_ww_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_sea_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_sea_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_ww_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_ww_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_ww_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0164
+2026-12-21,creative_removed,android_br_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_latam_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_sea_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_sea_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_ww_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_ww_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_sea_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_br_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_br_google_roas_20251201,google,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_sea_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_sea_google_roas_20251201,google,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_ww_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_latam_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_latam_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_ww_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_br_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0163
+2026-12-21,creative_added,android_br_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_ww_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_ww_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_latam_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_ww_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_sea_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_sea_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_ww_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_ww_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_ww_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0165
+2026-12-21,creative_removed,android_br_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_br_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_latam_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_latam_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_sea_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_sea_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_ww_applovin_roas_20251201,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_ww_applovin_roas_20251201,applovin,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_br_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_latam_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_latam_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_sea_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_sea_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_ww_applovin_roas_20251201,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_ww_applovin_roas_20251201,applovin,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_br_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_br_google_roas_20251201,google,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_sea_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_sea_google_roas_20251201,google,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_ww_google_roas_20251201,google,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_ww_google_roas_20251201,google,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_latam_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_latam_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_ww_google_roas_20251201,google,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_ww_google_roas_20251201,google,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_br_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0164
+2026-12-21,creative_added,android_br_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_ww_meta_roas_20251201,meta,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_ww_meta_roas_20251201,meta,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_latam_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_latam_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_ww_meta_roas_20251201,meta,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_ww_meta_roas_20251201,meta,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_latam_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_latam_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_sea_unity_roas_20251201,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_sea_unity_roas_20251201,unity,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_sea_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_sea_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_ww_unity_roas_20251201,unity,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_ww_unity_roas_20251201,unity,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_br_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_br_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_latam_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_latam_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_sea_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_sea_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_ww_mintegral_roas_20251201,mintegral,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_ww_mintegral_roas_20251201,mintegral,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_sea_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_sea_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_latam_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_latam_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_ww_mintegral_roas_20251201,mintegral,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_ww_mintegral_roas_20251201,mintegral,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_ww_unity_roas_20260824,unity,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_ww_unity_roas_20260824,unity,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,ios_ww-merge-tycoon_applovin_roas_20261130,applovin,ios,passed T3/T2 screen,PR_0166
+2026-12-21,creative_removed,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,lowest spend in the last 2 weeks; replaced by a new creative,PR_0165
+2026-12-21,creative_added,android_ww-merge-tycoon_applovin_roas_20261130,applovin,android,passed T3/T2 screen,PR_0166
+2026-12-21,creative_produced,,,,brief NEW_06,PR_0168
+2026-12-21,test_run,android_in_mintegral_cpi_20261221,mintegral,android,PLAN T3/T2 SCREEN in IN; control PR_0154; PR_0154 IPM 16.6 CVR 28% RPM $0.22; PR_0168 IPM 27.7 CVR 41% RPM $0.36,"PR_0154, PR_0168"
+2026-12-21,screen_pass,android_in_mintegral_cpi_20261221,mintegral,android,"RPM 1.64x, IPM 1.66x, CVR 1.46x control",PR_0168
+2026-12-21,creative_produced,,,,brief NEW_08,PR_0169
+2026-12-21,test_run,ios_in_meta_cpi_20261221,meta,ios,PLAN T3/T2 SCREEN in IN; control PR_0154; PR_0154 IPM 15.7 CVR 40% RPM $0.58; PR_0169 IPM 17.8 CVR 61% RPM $0.64,"PR_0154, PR_0169"
+2026-12-21,screen_pass,ios_in_meta_cpi_20261221,meta,ios,"RPM 1.11x, IPM 1.14x, CVR 1.51x control",PR_0169
+2026-12-21,creative_removed,android_br_applovin_roas_20251201,applovin,android,under 3% of spend for 3 weeks,PR_0103
+2026-12-21,target_held,ios_br_applovin_roas_20251201,applovin,ios,beating target 25% but the last cut added no volume (spend $351 -> $370/week),
+2026-12-21,creative_removed,ios_br_applovin_roas_20251201,applovin,ios,under 3% of spend for 3 weeks,PR_0147
+2026-12-21,target_changed,android_us_google_roas_20251201,google,android,"40% -> 45% (realized D7 ROAS 34%, 28%)",
+2026-12-21,creative_removed,android_br_google_roas_20251201,google,android,under 3% of spend for 3 weeks,PR_0143
+2026-12-21,creative_removed,android_sea_google_roas_20251201,google,android,under 3% of spend for 3 weeks,PR_0154
+2026-12-21,target_changed,ios_t1x_google_roas_20251201,google,ios,"50% -> 45% (realized D7 ROAS 67%, 58%)",
+2026-12-21,target_changed,ios_latam_google_roas_20251201,google,ios,"35% -> 40% (realized D7 ROAS 30%, 25%)",
+2026-12-21,creative_removed,ios_latam_meta_roas_20251201,meta,ios,under 3% of spend for 3 weeks,PR_0154
+2026-12-21,creative_removed,android_sea_unity_roas_20251201,unity,android,under 3% of spend for 3 weeks,PR_0108
+2026-12-21,creative_removed,android_sea_unity_roas_20251201,unity,android,under 3% of spend for 3 weeks,PR_0147
+2026-12-21,budget_changed,ios_t1x_unity_roas_20251201,unity,ios,"$5,036 -> $6,043/week (budget-capped, realized D7 ROAS 52%, 43% vs target 30%)",
+2026-12-21,target_changed,ios_ww_unity_roas_20251201,unity,ios,"30% -> 35% (realized D7 ROAS 23%, 24%)",
+2026-12-21,budget_changed,ios_t1x_mintegral_roas_20251201,mintegral,ios,"$6,279 -> $7,535/week (budget-capped, realized D7 ROAS 39%, 50% vs target 30%)",
+2026-12-21,target_changed,ios_t1x_meta_roas_20260629,meta,ios,"40% -> 45% (realized D7 ROAS 35%, 35%)",

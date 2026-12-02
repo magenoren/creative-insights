@@ -1,0 +1,22 @@
+country,tier,region
+US,T1,North America
+UK,T1,Europe
+CA,T1,North America
+AU,T1,Oceania
+DE,T1,Europe
+FR,T1,Europe
+JP,T1,East Asia
+KR,T1,East Asia
+BR,T2,LATAM
+MX,T2,LATAM
+ES,T2,Europe
+IT,T2,Europe
+TR,T2,MENA
+IN,T3,South Asia
+PH,T3,SEA
+ID,T3,SEA
+VN,T3,SEA
+TH,T3,SEA
+EG,T3,MENA
+PK,T3,South Asia
+Other,T3,Other

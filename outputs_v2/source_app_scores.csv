@@ -1,0 +1,450 @@
+network,source_app,app_genre,app_category,impressions,installs,spend,revenue_d7,ipm_index,rpi_index,rpm_index,roas_d7
+applovin,Zentu Sweet Swap,Match-3,Casual,25145981,418072,118718.7,33985.34,0.8084,0.8762,0.7084,0.2863
+applovin,Talvo Taxi Tycoon Pro,Tycoon,Simulation,22770864,454148,98262.98,41148.44,0.9037,1.093,0.9877,0.4188
+unity,Talvo Taxi Tycoon Pro,Tycoon,Simulation,13598306,242162,46568.82,17951.99,0.8292,1.079,0.8947,0.3855
+applovin,Kivra Block Lands Pro,Sandbox,Simulation,2704423,36656,41308.9,19744.86,1.2746,0.8017,1.0219,0.478
+applovin,Jumpi Craft Isle,Sandbox,Simulation,2436733,34925,34238.57,19221.43,1.2209,0.9798,1.1963,0.5614
+applovin,Jumpi Bingo Night Saga,Casino,Casino,5400002,102066,30987.19,11947.78,1.0069,0.9904,0.9973,0.3856
+applovin,Orvak Taxi Tycoon Deluxe,Tycoon,Simulation,3113941,56975,29725.46,14816.82,1.0569,1.0455,1.105,0.4985
+applovin,Yulo Sniper Ops,Shooter,Arcade,4469627,117461,29364.14,17651.99,1.2922,1.1026,1.4248,0.6011
+applovin,Drabo Pixel Town Plus,Sandbox,Arcade,2618919,38997,26868.18,14019.44,1.2061,1.0015,1.208,0.5218
+mintegral,Drabo Pixel Town Plus,Sandbox,Arcade,2081516,29160,26840.72,13454.65,1.1366,0.9839,1.1183,0.5013
+applovin,Zentu Hero Vale World,RPG,Role Playing,3888291,70678,24604.85,8368.28,1.0128,0.849,0.8599,0.3401
+unity,Gremo Poker Club Pro,Casino,Casino,3429802,66784,21290.95,10167.56,1.2429,0.8942,1.1114,0.4776
+applovin,Gremo Poker Club Pro,Casino,Casino,2675622,56090,21095.33,10142.86,1.3464,0.8804,1.1854,0.4808
+applovin,Snivo Stack Dash Deluxe,Hypercasual,Casual,1555535,20339,19084.25,10219.06,1.1122,1.0542,1.1725,0.5355
+applovin,Brixo Tile Burst World,Match-3,Puzzle,5217421,97731,18933.26,7465.88,0.8826,1.1396,1.0058,0.3943
+applovin,Snivo Mine Mogul Pro,Tycoon,Simulation,2281847,34131,18428.28,8069.95,0.8572,1.1795,1.011,0.4379
+applovin,Lumio Jackpot Bay,Casino,Casino,1597723,18687,18297.02,7449.58,1.076,0.8684,0.9345,0.4071
+applovin,Talvo Tile Burst,Match-3,Puzzle,2441692,48345,16368.47,9829.32,1.0575,1.2545,1.3267,0.6005
+applovin,Talvo Stack Dash Go,Hypercasual,Arcade,4019782,92350,15437.68,6279.42,1.0403,1.0295,1.0709,0.4068
+applovin,Pexil Sniper Ops,Shooter,Action,1372031,16386,15017.21,3973.96,0.8656,0.7621,0.6597,0.2646
+applovin,Yulo Mine Mogul 2,Tycoon,Strategy,2047806,57008,14717.14,10540.63,1.3664,1.0666,1.4573,0.7162
+applovin,Morvi Color Sort 2,Hypercasual,Casual,1600425,19754,14395.63,6403.95,0.9034,1.1765,1.0629,0.4449
+applovin,Kivra Cube Life World,Sandbox,Arcade,8551247,247146,14268.44,7004.59,1.1546,1.1527,1.3309,0.4909
+applovin,Jumpi Dragon Oath World,RPG,Adventure,1678515,28102,14222.5,5392.66,1.0029,0.8696,0.8722,0.3792
+mintegral,Wizzo Jackpot Bay 2,Casino,Card,1367049,22398,13966.14,5058.8,0.9767,0.8132,0.7943,0.3622
+applovin,Pexil Sniper Ops Go,Shooter,Action,3851814,75052,13626.03,3748.03,0.906,0.8672,0.7856,0.2751
+applovin,Wizzo Merge Bakery World,Merge,Simulation,2183071,57915,13545.85,10762.07,1.4147,1.3405,1.8965,0.7945
+applovin,Kivra Paper Fold,Hypercasual,Puzzle,1922515,31456,13359.27,4434.29,0.8851,0.8913,0.7889,0.3319
+applovin,Vexo Color Sort Saga,Hypercasual,Arcade,2219446,50214,13144.4,5935.51,1.1308,0.9979,1.1284,0.4516
+applovin,Brixo Burger Boss Go,Tycoon,Simulation,1608740,26759,12753.54,3938.85,0.9059,0.7966,0.7217,0.3088
+applovin,Lumio Jewel Rows Story,Match-3,Puzzle,1558153,30825,12659.46,9118.41,1.2404,1.2423,1.5411,0.7203
+applovin,Quirka Hotel Empire 2,Tycoon,Simulation,3592794,67622,12314.82,3013.76,0.9262,0.7521,0.6966,0.2447
+applovin,Talvo Slots Palace World,Casino,Casino,1615477,28681,12182.48,4424.18,1.0291,0.8153,0.839,0.3632
+applovin,Quirka Merge Harbor 2,Merge,Puzzle,1406643,33794,12005.79,8113.09,1.3306,1.0994,1.4629,0.6758
+mintegral,Yulo Sniper Ops,Shooter,Arcade,1459194,34374,11943.77,7102.65,1.1784,1.0994,1.2955,0.5947
+applovin,Drabo Pixel Town 2,Sandbox,Simulation,1253817,15966,11798.11,4189.62,0.8791,0.9479,0.8333,0.3551
+unity,Wizzo Merge Bakery World,Merge,Simulation,2168374,50673,11528.5,9050.69,1.3185,1.3846,1.8257,0.7851
+applovin,Zentu Burger Boss World,Tycoon,Simulation,2256493,51923,11236.67,6292.87,1.2209,1.1364,1.3874,0.56
+mintegral,Jumpi Bingo Night Saga,Casino,Casino,1646872,29475,11135.8,4491.72,0.951,0.9792,0.9311,0.4034
+applovin,Quirka Hero Vale 2,RPG,Adventure,1116570,16426,10665.79,4112.55,0.9589,0.9257,0.8876,0.3856
+applovin,Vexo Rope Twist Go,Hypercasual,Casual,1426616,22996,10626.38,2627.85,0.9331,0.6745,0.6294,0.2473
+applovin,Snivo Sweet Swap Pro,Match-3,Puzzle,1191569,17775,10484.06,3010.39,0.9405,0.7098,0.6676,0.2871
+applovin,Brixo Bingo Night Pro,Casino,Casino,999463,9337,10408.47,2380.2,0.7307,0.8499,0.6211,0.2287
+mintegral,Tazzo Dragon Oath,RPG,Adventure,1061227,17974,10275.92,4690.07,1.0026,1.0095,1.0121,0.4564
+applovin,Tazzo Dragon Oath Story,RPG,Role Playing,2327250,45671,10238.42,4654.08,0.949,1.1941,1.1332,0.4546
+applovin,Orvak Zombie Strike Go,Shooter,Arcade,1584180,26986,10151.13,4102.07,0.929,1.0518,0.9771,0.4041
+mintegral,Orvak Taxi Tycoon Deluxe,Tycoon,Simulation,889056,15169,10149.67,4848.04,0.9936,1.0353,1.0287,0.4777
+unity,Snivo Mine Mogul Pro,Tycoon,Simulation,1581048,21123,9979.1,3954.95,0.791,1.1529,0.912,0.3963
+applovin,Jumpi Taxi Tycoon Plus,Tycoon,Strategy,1175925,15295,9901.86,3883.49,0.7997,1.0995,0.8792,0.3922
+mintegral,Drabo Pixel Town 2,Sandbox,Simulation,911368,11525,9803.79,3294.3,0.87,0.9304,0.8094,0.336
+applovin,Haxxi Color Sort Pro,Hypercasual,Arcade,2380985,61581,9671.79,3432.95,1.1851,0.8489,1.0061,0.3549
+applovin,Haxxi Hotel Empire,Tycoon,Casual,1826194,35808,9080.08,4182.6,1.0165,1.1119,1.1303,0.4606
+applovin,Kivra Candy Rows World,Match-3,Puzzle,2479819,34150,8958.37,2701.39,0.7251,1.1119,0.8062,0.3015
+applovin,Fablo Cube Life Deluxe,Sandbox,Simulation,1591602,28296,8666.54,3856.04,0.9788,1.1067,1.0832,0.4449
+unity,Drabo Stack Dash Story,Hypercasual,Arcade,1308378,20028,8514.18,4215.49,0.9635,1.1696,1.1269,0.4951
+applovin,Fablo Mine Mogul Deluxe,Tycoon,Casual,1033638,10485,8434.15,2700.86,0.7337,1.0575,0.7759,0.3202
+applovin,Tazzo Merge Isles 2,Merge,Casual,1255348,15781,8348.49,3577.36,0.8169,1.308,1.0685,0.4285
+applovin,Drabo Rope Twist 2,Hypercasual,Casual,2177073,47689,8265.28,2215.42,0.9739,0.7227,0.7038,0.268
+unity,Lumio Merge Harbor Saga,Merge,Casual,1658608,21991,8246.86,2494.6,0.7569,0.985,0.7456,0.3025
+applovin,Wizzo Burger Boss,Tycoon,Simulation,652824,3538,8159.56,2460.4,0.5939,1.2414,0.7372,0.3015
+applovin,Gremo Lucky Reels,Casino,Casino,1420195,23639,8084.85,2606.86,0.9494,0.8511,0.808,0.3224
+applovin,Drabo Blade Saga,RPG,Adventure,1671628,51216,7784.2,3564.47,1.4105,0.7964,1.1233,0.4579
+unity,Wizzo Jackpot Bay 2,Casino,Card,1228020,19307,7560.3,2559.39,0.9564,0.7911,0.7566,0.3385
+applovin,Tazzo Candy Rows Saga,Match-3,Puzzle,1366218,42939,7323.32,7055.35,1.5348,1.4048,2.1562,0.9634
+applovin,Zentu Merge Grove Go,Merge,Puzzle,1620833,21045,7012.08,2341.21,0.6676,1.3159,0.8785,0.3339
+applovin,Drabo Poker Club Story,Casino,Casino,2041228,34561,6931.92,2685.11,0.8279,1.1981,0.9919,0.3874
+applovin,Kivra Merge Manor,Merge,Simulation,1093873,16487,6905.64,2794.97,0.8202,1.2467,1.0225,0.4047
+unity,Lumio Bullet Rush 2,Shooter,Arcade,1988267,43665,6766.67,3194.39,1.0011,1.0979,1.0991,0.4721
+applovin,Snivo Zombie Strike Story,Shooter,Action,1725334,37659,6669.17,2322.09,1.1464,0.8268,0.9479,0.3482
+unity,Haxxi Color Sort Pro,Hypercasual,Arcade,1858599,40618,6591.57,2178.05,1.0154,0.8139,0.8264,0.3304
+applovin,Haxxi Taxi Tycoon,Tycoon,Casual,867225,10684,6563.54,1952.72,0.8562,0.9456,0.8096,0.2975
+mintegral,Gremo Candy Rows Go,Match-3,Puzzle,1157407,18997,6519.85,1828.78,0.8515,0.8016,0.6826,0.2805
+unity,Zentu Hero Vale World,RPG,Role Playing,1248928,20316,6472.69,2146.46,0.9203,0.8759,0.8061,0.3316
+applovin,Yulo Stack Dash Plus,Hypercasual,Casual,2392177,73636,6384.74,2729.82,1.3028,0.8114,1.0571,0.4276
+unity,Vexo Build Bay Saga,Sandbox,Simulation,1695258,80341,6371.33,4941.67,2.0654,0.8318,1.7179,0.7756
+applovin,Snivo Color Sort Pro,Hypercasual,Arcade,1625907,37125,6322.43,2323.39,1.0976,0.8846,0.971,0.3675
+applovin,Vexo Gun Valley,Shooter,Action,1126106,30991,6252.92,4046.74,1.2235,1.149,1.4057,0.6472
+mintegral,Lumio Iron Legends,RPG,Strategy,1030437,25198,6148.33,2960.38,1.2124,0.8782,1.0648,0.4815
+applovin,Tazzo Ball Hop Story,Hypercasual,Racing,767359,10901,6107.73,1414.65,0.8183,0.7263,0.5944,0.2316
+unity,Fablo Color Sort Plus,Hypercasual,Arcade,2076946,52763,6098.88,1815.02,1.1548,0.6379,0.7367,0.2976
+mintegral,Fablo Cube Life Deluxe,Sandbox,Simulation,880479,14170,6098.86,2745.21,0.9659,1.1156,1.0775,0.4501
+applovin,Zentu Gem Lanes Plus,Match-3,Puzzle,1515171,33137,6060.1,2495.52,0.9583,1.0539,1.01,0.4118
+unity,Gremo Color Sort Deluxe,Hypercasual,Puzzle,722203,11225,6043.98,3109.49,1.0363,1.1404,1.1819,0.5145
+unity,Talvo Mine Mogul,Tycoon,Casual,1984703,73461,6012.51,4486.67,1.5001,1.157,1.7356,0.7462
+mintegral,Morvi Ball Hop Saga,Hypercasual,Sports,597186,10962,5967.42,1879.42,1.0845,0.6937,0.7523,0.3149
+applovin,Lumio Rope Twist,Hypercasual,Sports,859983,11979,5953.27,1313.47,0.8088,0.8039,0.6503,0.2206
+applovin,Brixo Slots Palace,Casino,Card,1016405,18201,5753.15,2349.67,0.8865,1.0276,0.911,0.4084
+unity,Kivra Mine Mogul,Tycoon,Casual,1106929,18396,5735.14,2392.89,0.944,1.0016,0.9455,0.4172
+unity,Zentu Rope Twist Saga,Hypercasual,Sports,1209609,18586,5608.93,1569.13,0.8145,0.8413,0.6852,0.2798
+unity,Quirka Merge Harbor 2,Merge,Puzzle,856123,18710,5604.41,3681.95,1.2153,1.0917,1.3267,0.657
+mintegral,Lumio Merge Harbor Saga,Merge,Casual,1001895,14298,5539.26,1675.49,0.8196,1.0579,0.867,0.3025
+unity,Yulo Sniper Ops,Shooter,Arcade,1094405,25636,5482.44,3261.14,1.1579,1.1109,1.2864,0.5948
+unity,Zentu Merge Grove Go,Merge,Puzzle,1519194,17478,5271.16,1611.08,0.6142,1.2506,0.7681,0.3056
+mintegral,Tazzo Merge Grove Deluxe,Merge,Puzzle,592320,10505,5216.96,2206.35,0.9613,0.9925,0.954,0.4229
+applovin,Brixo Farm Inc Story,Tycoon,Strategy,1059433,16286,5184.45,2254.85,0.8618,1.2686,1.0933,0.4349
+unity,Jumpi Craft Isle,Sandbox,Simulation,469001,6015,5155.45,2570.27,1.1685,0.9101,1.0635,0.4986
+applovin,Zentu Rope Twist Saga,Hypercasual,Sports,819112,14093,5115.54,1328.15,0.9041,0.757,0.6844,0.2596
+mintegral,Snivo Stack Dash Deluxe,Hypercasual,Casual,359019,4627,5107.95,2591.28,1.0661,1.0087,1.0754,0.5073
+mintegral,Kivra Stack Dash,Hypercasual,Puzzle,480334,6203,5083.8,2026.49,0.864,1.1339,0.9797,0.3986
+applovin,Gremo Tile Burst Plus,Match-3,Puzzle,1938497,57435,5039.8,2736.65,1.2231,1.1092,1.3567,0.543
+applovin,Morvi Candy Rows,Match-3,Casual,1625200,32648,5037.99,1937.43,0.9083,1.0853,0.9858,0.3846
+applovin,Fablo Tile Burst,Match-3,Casual,1470663,37629,5022.2,2871.82,1.0946,1.2138,1.3286,0.5718
+applovin,Gremo Candy Rows Go,Match-3,Puzzle,1121400,19872,4983.05,1385.64,0.8798,0.8104,0.713,0.2781
+applovin,Haxxi Gun Valley,Shooter,Action,984545,25124,4960.69,2776.88,1.2102,1.2062,1.4597,0.5598
+applovin,Ploni Color Sort Deluxe,Hypercasual,Sports,353987,2993,4959.62,1886.34,0.8519,1.0476,0.8924,0.3803
+applovin,Vexo Ball Hop Saga,Hypercasual,Racing,761130,17161,4922.51,2056.06,1.1174,0.9061,1.0125,0.4177
+applovin,Brixo Merge Bakery World,Merge,Casual,532964,7315,4917.64,2500.1,1.0224,1.141,1.1666,0.5084
+applovin,Vexo Sweet Swap Plus,Match-3,Casual,1672462,56133,4839.76,2696.08,1.4591,0.9746,1.422,0.5571
+applovin,Pexil Bullet Rush Story,Shooter,Arcade,1085039,16614,4835.44,1437.94,0.7378,1.1217,0.8276,0.2974
+mintegral,Zentu Merge Grove Go,Merge,Puzzle,834804,10477,4719.32,1619.65,0.6778,1.2696,0.8606,0.3432
+applovin,Tazzo Candy Rows,Match-3,Puzzle,1964457,50115,4671.64,1616.63,1.1001,0.8323,0.9156,0.3461
+mintegral,Talvo Tile Burst,Match-3,Puzzle,511747,9057,4633.52,2804.83,1.0336,1.2592,1.3015,0.6053
+mintegral,Jumpi Dragon Oath World,RPG,Adventure,449310,7115,4600.77,1773.04,0.9706,0.9196,0.8925,0.3854
+applovin,Wizzo Merge Isles World,Merge,Simulation,1022687,20345,4551.06,2159.96,0.9755,1.2712,1.24,0.4746
+unity,Ploni Merge Isles Pro,Merge,Simulation,1381624,17956,4492.48,1418.19,0.7782,1.1368,0.8846,0.3157
+applovin,Fablo Color Sort Plus,Hypercasual,Arcade,1140218,33105,4485.17,1440.03,1.2833,0.6459,0.8288,0.3211
+applovin,Pexil Merge Bakery Deluxe,Merge,Casual,1216321,26410,4425.04,2604.99,0.9972,1.4116,1.4075,0.5887
+applovin,Snivo Hotel Empire Go,Tycoon,Simulation,428146,4158,4401.44,1355.09,0.7236,1.0635,0.7695,0.3079
+unity,Ploni Sweet Swap,Match-3,Puzzle,444076,3175,4385.06,1364.59,0.8105,0.999,0.8097,0.3112
+applovin,Fablo Jackpot Bay,Casino,Card,2096753,62543,4327.85,2075.05,1.1676,1.056,1.2329,0.4795
+unity,Brixo Bingo Night Pro,Casino,Casino,497216,4143,4319.42,941.09,0.7258,0.8828,0.6407,0.2179
+applovin,Lumio Stack Dash Deluxe,Hypercasual,Casual,1400961,49748,4318.91,2534.74,1.4684,0.98,1.4391,0.5869
+unity,Kivra Rope Twist Deluxe,Hypercasual,Arcade,2221731,48754,4305.59,1476.42,0.9608,0.9223,0.8862,0.3429
+mintegral,Vexo Pixel Town 2,Sandbox,Simulation,349523,3582,4251.18,1119.25,0.8697,0.8611,0.7488,0.2633
+mintegral,Gremo Color Sort Deluxe,Hypercasual,Puzzle,348610,5481,4233.17,2689.26,1.0292,1.237,1.2731,0.6353
+applovin,Wizzo Merge Bakery,Merge,Simulation,1396878,36946,4228.16,1828.11,1.3628,0.8855,1.2068,0.4324
+unity,Orvak Sweet Swap Plus,Match-3,Puzzle,893291,14615,4228.09,1918.89,0.8838,1.2138,1.0728,0.4538
+unity,Pexil Ball Hop Saga,Hypercasual,Casual,813240,18520,4195.05,3534.43,1.1075,1.6005,1.7725,0.8425
+applovin,Pexil Mine Mogul World,Tycoon,Casual,766847,9972,4194.83,1707.8,0.6889,1.4574,1.004,0.4071
+applovin,Vexo Merge Harbor,Merge,Simulation,1136823,19460,4193.0,1479.06,0.8507,1.1844,1.0076,0.3527
+unity,Talvo Slots Palace World,Casino,Casino,743021,12153,4178.6,1445.09,0.9549,0.8187,0.7818,0.3458
+applovin,Yulo Color Sort Deluxe,Hypercasual,Racing,567374,5978,4170.46,1056.47,0.7316,1.0275,0.7517,0.2533
+mintegral,Tazzo Ball Hop Saga,Hypercasual,Sports,631739,14069,4166.88,1812.58,1.286,0.7695,0.9896,0.435
+unity,Snivo Paper Fold Pro,Hypercasual,Sports,780557,8183,4111.87,1065.43,0.7555,0.9411,0.711,0.2591
+applovin,Fablo Merge Manor,Merge,Casual,1209251,36214,4098.26,1613.65,1.2666,0.8474,1.0733,0.3937
+mintegral,Lumio Jewel Rows Story,Match-3,Puzzle,402096,7380,4080.51,3009.33,1.1441,1.2321,1.4096,0.7375
+applovin,Talvo Mine Mogul 2,Tycoon,Strategy,1036888,24078,4056.95,2035.66,1.047,1.113,1.1653,0.5018
+applovin,Wizzo Burger Boss 2,Tycoon,Strategy,1015340,20208,4049.41,1206.57,0.9616,0.785,0.7549,0.298
+applovin,Orvak Gem Lanes Pro,Match-3,Casual,1557273,26217,4049.29,1153.74,0.7398,1.0295,0.7616,0.2849
+mintegral,Ploni Bullet Rush,Shooter,Action,509604,8066,4040.29,1864.23,1.1118,0.9679,1.0761,0.4614
+applovin,Brixo Hero Vale,RPG,Adventure,399110,4160,3997.27,1140.32,0.7752,0.9606,0.7446,0.2853
+mintegral,Zentu Paper Fold,Hypercasual,Arcade,291697,5007,3960.08,2493.79,1.0719,1.1393,1.2212,0.6297
+unity,Lumio Rope Twist,Hypercasual,Sports,723999,8986,3950.48,818.5,0.7537,0.7856,0.5921,0.2072
+mintegral,Lumio Rope Twist,Hypercasual,Sports,420242,5286,3945.65,829.37,0.8101,0.7937,0.6429,0.2102
+applovin,Quirka Cube Life,Sandbox,Simulation,1509987,62453,3942.56,2338.15,1.6376,0.8992,1.4726,0.5931
+applovin,Gremo Slots Palace,Casino,Casino,1391252,27815,3872.79,1796.78,0.9557,1.2251,1.1709,0.4639
+unity,Jumpi Merge Grove Deluxe,Merge,Simulation,1122104,29203,3843.04,2491.45,1.1927,1.2089,1.4419,0.6483
+applovin,Ploni Merge Isles Pro,Merge,Simulation,1009948,14981,3820.73,1173.38,0.8304,1.0334,0.8581,0.3071
+unity,Orvak Squad Fire,Shooter,Arcade,1016774,34007,3818.2,2268.48,1.5865,0.8692,1.379,0.5941
+unity,Tazzo Merge Grove Deluxe,Merge,Puzzle,637266,10721,3787.89,1471.01,0.9391,0.9391,0.8819,0.3883
+applovin,Lumio Bullet Rush 2,Shooter,Arcade,838317,21262,3754.8,2114.66,1.1178,1.2006,1.342,0.5632
+applovin,Snivo Taxi Tycoon,Tycoon,Casual,551623,7393,3732.18,1439.2,0.8885,1.1155,0.9912,0.3856
+mintegral,Fablo Merge Grove Story,Merge,Casual,275710,2137,3714.07,934.91,0.7626,0.9636,0.7348,0.2517
+applovin,Vexo Jewel Rows Deluxe,Match-3,Puzzle,1016908,18621,3710.5,859.52,0.8339,0.7993,0.6666,0.2316
+applovin,Morvi Merge Harbor Saga,Merge,Casual,302753,3169,3701.53,1620.95,0.8616,1.125,0.9693,0.4379
+applovin,Drabo Taxi Tycoon Go,Tycoon,Simulation,1432868,30943,3676.15,1947.78,0.9212,1.3987,1.2884,0.5298
+mintegral,Yulo Rune Lords World,RPG,Strategy,297099,4202,3644.53,2109.26,0.9507,1.2466,1.1851,0.5787
+applovin,Brixo Jackpot Bay Plus,Casino,Casino,1202780,32260,3640.44,1640.05,1.1042,0.9907,1.0939,0.4505
+unity,Lumio Sweet Swap,Match-3,Puzzle,277550,2731,3586.22,1930.0,1.0676,1.0049,1.0728,0.5382
+mintegral,Lumio Sweet Swap,Match-3,Puzzle,187943,2240,3584.76,2168.57,1.0538,1.064,1.1212,0.6049
+applovin,Morvi Pixel Town,Sandbox,Adventure,1184868,22129,3564.72,821.31,0.8502,0.7588,0.6451,0.2304
+unity,Haxxi Hotel Empire,Tycoon,Casual,926278,16296,3535.51,1464.87,0.9308,1.0383,0.9664,0.4143
+mintegral,Lumio Jackpot Bay,Casino,Casino,267369,3171,3485.99,1544.42,1.0393,0.9453,0.9825,0.443
+applovin,Haxxi Bingo Night,Casino,Card,926082,9478,3469.9,597.65,0.6025,0.869,0.5236,0.1722
+unity,Haxxi Ball Hop 2,Hypercasual,Sports,525571,7244,3454.69,1167.57,0.8269,0.9822,0.8121,0.338
+mintegral,Quirka Jewel Rows Plus,Match-3,Puzzle,532576,8981,3424.59,1193.78,0.9266,0.8959,0.8302,0.3486
+unity,Gremo Bingo Night,Casino,Casino,915907,17847,3370.94,1256.27,0.9239,1.016,0.9387,0.3727
+applovin,Wizzo Stack Dash 2,Hypercasual,Puzzle,638092,9131,3330.4,995.2,0.8756,0.9472,0.8294,0.2988
+applovin,Zentu Candy Rows Pro,Match-3,Puzzle,694452,17027,3318.73,1529.28,1.1543,0.9921,1.1451,0.4608
+applovin,Zentu Jewel Rows Saga,Match-3,Casual,531020,10156,3305.85,1160.09,0.999,0.9291,0.9282,0.3509
+unity,Drabo Pixel Town 2,Sandbox,Simulation,465563,5386,3304.26,1118.31,0.8772,0.9335,0.8189,0.3384
+applovin,Jumpi Merge Isles,Merge,Casual,857258,22671,3291.94,1350.47,1.1974,0.8437,1.0102,0.4102
+mintegral,Brixo Tile Burst World,Match-3,Puzzle,808314,14350,3270.06,1379.01,0.8707,1.1269,0.9812,0.4217
+unity,Ploni Color Sort Deluxe,Hypercasual,Sports,290073,2203,3248.43,1159.43,0.8544,1.051,0.898,0.3569
+unity,Kivra Paper Fold,Hypercasual,Puzzle,637456,9239,3235.06,1049.59,0.8555,0.9493,0.8121,0.3244
+applovin,Gremo Merge Harbor Saga,Merge,Simulation,1302264,30523,3192.59,1501.19,1.0591,1.1911,1.2615,0.4702
+applovin,Snivo Gem Lanes,Match-3,Casual,588824,10848,3187.1,1038.11,0.9384,0.8944,0.8393,0.3257
+applovin,Tazzo Paper Fold Saga,Hypercasual,Arcade,1018373,29244,3181.26,1491.7,1.2286,1.0423,1.2806,0.4689
+applovin,Kivra Jewel Rows Go,Match-3,Puzzle,822774,12193,3094.0,1190.21,0.7888,1.3209,1.042,0.3847
+mintegral,Yulo Mine Mogul 2,Tycoon,Strategy,320900,7969,3059.65,2059.31,1.2022,1.0604,1.2747,0.6731
+applovin,Brixo Ball Hop 2,Hypercasual,Casual,629954,9624,3034.36,706.8,0.8019,0.8341,0.6688,0.2329
+mintegral,Snivo Zombie Strike Pro,Shooter,Arcade,343890,7026,3021.7,1083.25,1.1057,0.7449,0.8237,0.3585
+applovin,Snivo Lucky Reels Saga,Casino,Casino,962969,16613,2978.84,961.55,0.8106,1.1033,0.8943,0.3228
+applovin,Morvi Stack Dash 2,Hypercasual,Puzzle,428178,5858,2952.05,662.0,0.884,0.7741,0.6843,0.2243
+applovin,Gremo Sweet Swap Plus,Match-3,Casual,529090,8769,2904.92,910.47,0.908,0.8973,0.8147,0.3134
+applovin,Lumio Farm Inc Plus,Tycoon,Casual,844483,18227,2867.47,963.6,1.0326,0.8828,0.9116,0.336
+mintegral,Kivra Jewel Rows Go,Match-3,Puzzle,667108,9412,2865.69,1119.33,0.7741,1.2398,0.9598,0.3906
+mintegral,Pexil Sniper Ops,Shooter,Action,215502,2342,2806.08,766.25,0.8865,0.8755,0.7761,0.2731
+applovin,Tazzo Lucky Reels,Casino,Casino,584159,7110,2714.79,666.97,0.7151,1.0339,0.7394,0.2457
+applovin,Yulo Block Lands,Sandbox,Adventure,451859,6297,2695.63,828.9,0.8505,1.0793,0.9179,0.3075
+mintegral,Quirka Hotel Empire 2,Tycoon,Simulation,1077222,20905,2682.8,767.92,0.9104,0.8385,0.7634,0.2862
+unity,Drabo Rope Twist 2,Hypercasual,Casual,858089,16416,2662.38,639.61,0.9193,0.6925,0.6366,0.2402
+applovin,Zentu Bingo Night Deluxe,Casino,Casino,1172737,42885,2624.25,1134.94,1.3558,0.8355,1.1327,0.4325
+unity,Snivo Zombie Strike Pro,Shooter,Arcade,431722,8290,2600.02,951.52,1.0865,0.8027,0.8721,0.366
+applovin,Ploni Candy Rows,Match-3,Puzzle,1071513,19919,2588.49,1017.76,0.8261,1.2702,1.0493,0.3932
+applovin,Fablo Mine Mogul 2,Tycoon,Casual,814624,21485,2571.01,1051.92,1.0842,0.9749,1.057,0.4091
+applovin,Wizzo Hero Vale Saga,RPG,Strategy,1099773,20264,2565.17,510.77,0.8198,0.7279,0.5968,0.1991
+mintegral,Tazzo Dragon Oath Story,RPG,Role Playing,553524,10571,2559.86,1261.66,0.9104,1.1618,1.0576,0.4929
+mintegral,Kivra Mine Mogul,Tycoon,Casual,291300,4701,2519.56,961.82,0.9599,0.9496,0.9115,0.3817
+applovin,Ploni Stack Dash World,Hypercasual,Racing,415454,10278,2494.63,1159.74,1.1411,0.981,1.1194,0.4649
+applovin,Wizzo Stack Dash,Hypercasual,Puzzle,864211,13566,2487.4,751.43,0.7435,1.1662,0.8671,0.3021
+unity,Vexo Rope Twist Go,Hypercasual,Casual,405949,5825,2446.85,513.72,0.8997,0.6555,0.5897,0.21
+mintegral,Vexo Bingo Night,Casino,Card,325313,4015,2445.47,1030.79,0.8166,1.231,1.0053,0.4215
+unity,Lumio Slots Palace Saga,Casino,Casino,436117,7560,2425.55,829.42,0.9179,0.8757,0.8038,0.342
+unity,Haxxi Taxi Tycoon,Tycoon,Casual,358293,3721,2407.93,588.64,0.8241,0.8981,0.7401,0.2445
+applovin,Kivra Merge Grove,Merge,Casual,677698,13695,2403.7,863.91,0.8965,1.0633,0.9532,0.3594
+applovin,Haxxi Merge Isles,Merge,Simulation,987797,17657,2396.49,1068.38,0.7763,1.5525,1.2052,0.4458
+unity,Drabo Blade Saga,RPG,Adventure,652650,18215,2382.48,1029.77,1.1879,0.7778,0.9239,0.4322
+unity,Wizzo Burger Boss,Tycoon,Simulation,233525,1118,2380.52,801.68,0.6949,1.1707,0.8135,0.3368
+mintegral,Yulo Burger Boss Go,Tycoon,Strategy,288706,5168,2372.41,1013.54,0.9368,1.0483,0.9821,0.4272
+applovin,Morvi Tile Burst Go,Match-3,Puzzle,710382,12603,2338.2,821.43,0.8268,1.0423,0.8618,0.3513
+unity,Snivo Tile Burst World,Match-3,Puzzle,682376,13675,2329.95,909.93,0.9127,1.0653,0.9723,0.3905
+unity,Vexo Iron Legends,RPG,Role Playing,681790,11954,2323.73,790.25,0.8838,0.9951,0.8795,0.3401
+applovin,Drabo Gem Lanes Deluxe,Match-3,Casual,397287,3979,2320.88,406.23,0.7074,0.8381,0.5929,0.175
+mintegral,Zentu Color Sort Deluxe,Hypercasual,Sports,466451,12337,2318.42,953.67,1.1143,0.806,0.8981,0.4113
+mintegral,Ploni Merge Isles Pro,Merge,Simulation,577962,8442,2318.18,887.42,0.8478,1.1348,0.9621,0.3828
+unity,Quirka Hero Vale 2,RPG,Adventure,307876,4001,2288.89,788.63,0.908,0.9132,0.8292,0.3445
+unity,Kivra Merge Isles,Merge,Casual,264868,3982,2267.48,993.69,1.1126,0.9072,1.0094,0.4382
+mintegral,Talvo Mine Mogul,Tycoon,Casual,661502,26608,2256.08,1873.28,1.4242,1.1586,1.65,0.8303
+unity,Lumio Candy Rows Story,Match-3,Puzzle,1433652,44363,2255.82,1574.86,1.2686,1.2983,1.6471,0.6981
+unity,Fablo Mine Mogul Deluxe,Tycoon,Casual,358541,3161,2254.21,771.12,0.7523,1.1391,0.857,0.3421
+unity,Zentu Burger Boss World,Tycoon,Simulation,572605,11959,2252.58,1145.92,1.0626,1.0969,1.1656,0.5087
+unity,Jumpi Paper Fold Go,Hypercasual,Casual,513085,8051,2246.4,752.74,0.8454,0.9439,0.798,0.3351
+applovin,Drabo Zombie Strike,Shooter,Action,1094092,21329,2220.17,730.72,0.9268,1.0454,0.9688,0.3291
+unity,Brixo Jackpot Bay Plus,Casino,Casino,842714,19660,2218.44,1001.8,1.044,1.0165,1.0612,0.4516
+unity,Talvo Sweet Swap Plus,Match-3,Puzzle,1068853,32051,2190.36,946.23,1.2484,0.8476,1.0581,0.432
+unity,Vexo Bingo Night,Casino,Card,510087,6394,2189.63,743.4,0.769,1.1659,0.8966,0.3395
+applovin,Snivo Squad Fire Go,Shooter,Action,726473,14671,2167.01,735.69,0.8889,1.0076,0.8957,0.3395
+unity,Snivo Lucky Reels Saga,Casino,Casino,810034,12402,2145.75,627.51,0.7434,1.0602,0.7881,0.2924
+applovin,Jumpi Paper Fold Plus,Hypercasual,Sports,1195181,22550,2143.96,497.48,0.8409,0.8134,0.684,0.232
+mintegral,Talvo Burger Boss Plus,Tycoon,Strategy,304434,2711,2142.07,341.81,0.7049,0.7994,0.5635,0.1596
+mintegral,Wizzo Merge Bakery World,Merge,Simulation,264469,6548,2125.07,1699.84,1.2075,1.2473,1.5061,0.7999
+unity,Lumio Squad Fire,Shooter,Action,1040148,34493,2124.73,989.82,1.3369,0.8556,1.1438,0.4659
+mintegral,Kivra Color Sort Plus,Hypercasual,Arcade,792661,25255,2116.58,1105.13,1.2355,1.041,1.2861,0.5221
+unity,Quirka Ball Hop Saga,Hypercasual,Puzzle,853369,31447,2094.62,1188.28,1.5248,0.8418,1.2836,0.5673
+mintegral,Orvak Mine Mogul Deluxe,Tycoon,Casual,308748,3945,2072.8,538.98,0.795,0.925,0.7354,0.26
+mintegral,Tazzo Rope Twist Go,Hypercasual,Racing,198021,5228,2069.93,1119.64,1.2033,0.864,1.0397,0.5409
+mintegral,Snivo Taxi Tycoon,Tycoon,Casual,250503,3114,2034.8,923.15,0.9198,1.1465,1.0546,0.4537
+unity,Tazzo Ball Hop Story,Hypercasual,Racing,338383,4276,2029.76,456.7,0.8355,0.8131,0.6793,0.225
+applovin,Kivra Paper Fold Story,Hypercasual,Casual,942661,27779,2011.41,784.33,1.2386,0.858,1.0627,0.3899
+unity,Kivra Merge Manor,Merge,Simulation,404421,5460,2004.9,843.78,0.7972,1.2511,0.9974,0.4209
+unity,Lumio Farm Inc Plus,Tycoon,Casual,688091,13162,1994.14,668.73,0.9585,0.9041,0.8666,0.3353
+unity,Tazzo Ball Hop,Hypercasual,Casual,980065,23362,1993.59,515.19,1.0258,0.6802,0.6978,0.2584
+applovin,Brixo Cube Life Saga,Sandbox,Adventure,401971,10205,1976.93,977.26,1.1421,1.0486,1.1976,0.4943
+applovin,Snivo Merge Harbor,Merge,Casual,460405,5524,1969.66,499.34,0.6628,1.0466,0.6937,0.2535
+mintegral,Fablo Mine Mogul Deluxe,Tycoon,Casual,193556,1838,1968.83,586.96,0.8443,1.0193,0.8606,0.2981
+applovin,Brixo Rune Lords Go,RPG,Strategy,545812,6247,1954.72,201.69,0.6479,0.5902,0.3824,0.1032
+mintegral,Jumpi Craft Isle,Sandbox,Simulation,117766,1661,1949.97,1157.62,1.0787,1.0309,1.1121,0.5937
+unity,Tazzo Gun Valley Plus,Shooter,Action,302456,5520,1939.41,644.18,1.0509,0.7865,0.8265,0.3322
+applovin,Quirka Ball Hop,Hypercasual,Casual,210786,2711,1917.77,626.57,0.9618,0.9505,0.9142,0.3267
+mintegral,Wizzo Candy Rows Story,Match-3,Casual,241926,5975,1903.78,1038.86,1.1536,0.9345,1.078,0.5457
+mintegral,Brixo Rope Twist World,Hypercasual,Racing,267340,7019,1887.87,930.04,1.1835,0.8339,0.9869,0.4926
+mintegral,Gremo Color Sort Story,Hypercasual,Racing,436710,11852,1886.28,966.24,1.1399,1.0454,1.1917,0.5122
+unity,Morvi Merge Harbor Saga,Merge,Casual,204230,2076,1879.24,701.75,0.8819,1.009,0.8899,0.3734
+unity,Yulo Stack Dash Story,Hypercasual,Casual,380729,5656,1864.31,670.24,0.9011,1.057,0.9525,0.3595
+mintegral,Gremo Ball Hop World,Hypercasual,Arcade,197700,3329,1846.87,885.28,0.9999,1.1053,1.1052,0.4793
+mintegral,Tazzo Gun Valley Plus,Shooter,Action,182611,3438,1835.93,812.53,1.0486,0.926,0.971,0.4426
+unity,Pexil Cube Life Pro,Sandbox,Adventure,298600,4045,1823.72,690.71,0.8763,1.0848,0.9507,0.3787
+unity,Yulo Color Sort Deluxe,Hypercasual,Racing,301666,2788,1819.76,420.64,0.7267,1.0247,0.7446,0.2312
+unity,Pexil Zombie Strike Go,Shooter,Arcade,764505,14420,1792.0,675.56,0.8827,1.1874,1.0481,0.377
+mintegral,Kivra Cube Life World,Sandbox,Arcade,1387417,37059,1790.65,840.28,1.0771,1.1134,1.1992,0.4693
+mintegral,Haxxi Merge Manor,Merge,Casual,197520,4299,1774.27,903.56,1.0791,0.9399,1.0142,0.5093
+mintegral,Pexil Cube Life Pro,Sandbox,Adventure,154128,1993,1766.07,757.22,0.919,1.1254,1.0343,0.4288
+unity,Quirka Paper Fold Saga,Hypercasual,Sports,783741,16637,1761.25,791.98,0.9828,1.1399,1.1202,0.4497
+applovin,Lumio Hotel Empire Saga,Tycoon,Casual,355351,5305,1760.65,382.35,0.8346,0.7982,0.6662,0.2172
+unity,Quirka Merge Bakery,Merge,Casual,710104,13971,1758.41,469.77,0.9718,0.7302,0.7096,0.2672
+applovin,Vexo Zombie Strike 2,Shooter,Arcade,756022,12762,1756.9,382.32,0.8542,0.7948,0.6789,0.2176
+applovin,Jumpi Ball Hop Go,Hypercasual,Sports,204378,3020,1750.68,483.03,1.002,0.8125,0.8141,0.2759
+mintegral,Ploni Farm Inc,Tycoon,Strategy,282829,5088,1729.78,835.63,0.9961,1.1022,1.0979,0.4831
+unity,Haxxi Stack Dash Saga,Hypercasual,Racing,397849,7785,1705.1,668.39,1.0077,0.9754,0.9829,0.392
+unity,Haxxi Sweet Swap Go,Match-3,Puzzle,512805,11943,1697.45,843.04,1.1587,0.9675,1.121,0.4967
+mintegral,Pexil Stack Dash Saga,Hypercasual,Puzzle,155918,2112,1697.1,564.5,0.948,0.9267,0.8785,0.3326
+mintegral,Vexo Tile Burst Go,Match-3,Casual,182712,2132,1683.37,632.73,0.8671,1.0663,0.9246,0.3759
+mintegral,Snivo Tile Burst World,Match-3,Puzzle,309031,6412,1670.89,771.52,0.9586,1.0896,1.0444,0.4617
+mintegral,Zentu Rope Twist World,Hypercasual,Racing,394000,7278,1666.37,532.48,0.8828,0.9216,0.8136,0.3195
+unity,Morvi Hero Vale Plus,RPG,Strategy,584993,11362,1664.44,493.6,0.8954,0.8646,0.7742,0.2966
+unity,Gremo Slots Palace,Casino,Casino,679525,12000,1657.23,694.2,0.9384,1.1413,1.071,0.4189
+unity,Brixo Burger Boss Go,Tycoon,Simulation,272874,4291,1648.91,499.25,0.9093,0.8299,0.7546,0.3028
+applovin,Tazzo Gun Valley Deluxe,Shooter,Action,537995,16083,1647.81,1142.08,1.2095,1.2721,1.5385,0.6931
+unity,Quirka Ball Hop,Hypercasual,Casual,231467,2650,1646.55,512.55,0.91,0.9775,0.8895,0.3113
+mintegral,Lumio Jewel Rows Saga,Match-3,Casual,146945,1833,1645.72,613.95,0.8872,1.0514,0.9329,0.3731
+mintegral,Gremo Tile Burst Plus,Match-3,Puzzle,568916,16306,1633.07,938.29,1.1326,1.0607,1.2013,0.5746
+mintegral,Haxxi Stack Dash Saga,Hypercasual,Racing,229821,4402,1631.59,689.08,1.0206,0.9664,0.9863,0.4223
+mintegral,Vexo Poker Club,Casino,Casino,258713,6364,1627.18,1037.63,1.1203,1.0946,1.2262,0.6377
+mintegral,Kivra Merge Manor,Merge,Simulation,325463,4960,1626.59,590.19,0.842,1.1996,1.0101,0.3628
+mintegral,Lumio Bullet Rush 2,Shooter,Arcade,480597,12412,1619.93,786.24,1.0424,1.1894,1.2398,0.4854
+mintegral,Vexo Iron Legends,RPG,Role Playing,394896,7614,1618.73,617.62,0.928,0.9874,0.9164,0.3815
+mintegral,Yulo Stack Dash Plus,Hypercasual,Casual,532029,15013,1608.96,797.89,1.1715,0.9516,1.1148,0.4959
+mintegral,Fablo Squad Fire,Shooter,Arcade,1113712,20098,1599.37,316.18,0.805,0.7031,0.566,0.1977
+unity,Vexo Pixel Town 2,Sandbox,Simulation,208098,2113,1592.73,454.92,0.9128,0.9002,0.8217,0.2856
+mintegral,Drabo Merge Harbor World,Merge,Puzzle,141660,1241,1580.06,363.59,0.8218,0.9608,0.7895,0.2301
+mintegral,Snivo Zombie Strike Story,Shooter,Action,387653,8040,1577.21,565.38,1.0336,0.8426,0.8709,0.3585
+mintegral,Brixo Burger Boss Go,Tycoon,Simulation,161598,2465,1561.17,486.04,0.9296,0.8932,0.8303,0.3113
+applovin,Orvak Ball Hop World,Hypercasual,Racing,500608,9376,1547.24,462.43,0.9215,0.947,0.8727,0.2989
+unity,Orvak Jewel Rows,Match-3,Puzzle,422945,11351,1543.33,1111.84,1.1817,1.2254,1.448,0.7204
+unity,Zentu Poker Club,Casino,Casino,301717,3621,1528.54,398.85,0.7971,0.9767,0.7785,0.2609
+unity,Snivo Taxi Tycoon,Tycoon,Casual,257724,3071,1511.44,524.58,0.8733,1.0309,0.9003,0.3471
+unity,Zentu Bingo Night Deluxe,Casino,Casino,777264,24717,1509.94,620.03,1.2028,0.808,0.9718,0.4106
+unity,Snivo Gem Lanes,Match-3,Casual,340661,5746,1508.41,608.88,0.9117,1.0839,0.9882,0.4037
+mintegral,Vexo Sweet Swap Plus,Match-3,Casual,528990,17733,1483.38,895.87,1.2977,0.9753,1.2657,0.6039
+unity,Brixo Rope Twist World,Hypercasual,Racing,317829,8250,1456.67,682.53,1.1474,0.8677,0.9956,0.4686
+mintegral,Fablo Stack Dash Plus,Hypercasual,Racing,198776,3075,1451.65,436.36,0.9298,0.9381,0.8723,0.3006
+unity,Brixo Paper Fold Story,Hypercasual,Casual,325313,6071,1416.14,594.94,1.0032,1.0043,1.0075,0.4201
+mintegral,Jumpi Gem Lanes Plus,Match-3,Puzzle,593796,10153,1409.96,406.14,0.8604,0.9479,0.8155,0.2881
+mintegral,Zentu Burger Boss World,Tycoon,Simulation,256177,5754,1407.95,784.9,1.0849,1.0547,1.1443,0.5575
+unity,Ploni Candy Rows,Match-3,Puzzle,648300,10746,1368.77,524.67,0.8313,1.1915,0.9905,0.3833
+mintegral,Jumpi Merge Harbor Go,Merge,Simulation,130939,2905,1361.76,955.95,1.1231,1.0682,1.1997,0.702
+unity,Jumpi Candy Rows,Match-3,Puzzle,698064,14191,1338.57,432.05,0.9238,0.9353,0.864,0.3228
+unity,Fablo Cube Life,Sandbox,Simulation,420063,10070,1328.25,387.71,1.1101,0.6956,0.7722,0.2919
+mintegral,Kivra Merge Grove,Merge,Casual,334183,6237,1316.41,488.72,0.8711,1.0628,0.9258,0.3713
+unity,Zentu Candy Rows Pro,Match-3,Puzzle,341282,7544,1315.48,498.98,1.0413,0.8944,0.9314,0.3793
+unity,Quirka Cube Life,Sandbox,Simulation,610062,21980,1295.62,770.23,1.4263,0.9072,1.2939,0.5945
+unity,Ploni Stack Dash World,Hypercasual,Racing,271140,5877,1281.21,596.15,1.0501,0.9882,1.0377,0.4653
+mintegral,Gremo Color Sort,Hypercasual,Casual,117219,1766,1278.36,571.56,0.973,1.0652,1.0364,0.4471
+applovin,Yulo Dragon Oath Saga,RPG,Role Playing,411373,8732,1263.4,392.78,0.943,0.9343,0.881,0.3109
+unity,Kivra Merge Grove Plus,Merge,Casual,372068,4781,1258.26,365.78,0.8079,1.0113,0.817,0.2907
+mintegral,Wizzo Slots Palace Pro,Casino,Card,203186,3839,1254.44,573.4,0.9312,1.0859,1.0112,0.4571
+mintegral,Orvak Ball Hop Go,Hypercasual,Sports,101422,1687,1250.55,524.09,1.048,0.9148,0.9587,0.4191
+mintegral,Zentu Jewel Rows Saga,Match-3,Casual,154855,2768,1238.22,472.12,0.9834,0.9822,0.9659,0.3813
+unity,Brixo Gem Lanes Plus,Match-3,Puzzle,445925,7892,1238.19,637.77,0.8963,1.4218,1.2743,0.5151
+unity,Drabo Gem Lanes Deluxe,Match-3,Casual,265726,2332,1229.16,201.39,0.6893,0.8787,0.6057,0.1638
+applovin,Vexo Sniper Ops,Shooter,Action,428574,13838,1224.15,649.42,1.2195,1.0797,1.3167,0.5305
+mintegral,Yulo Cube Life,Sandbox,Adventure,158663,2454,1219.14,328.49,0.9792,0.8089,0.7921,0.2694
+unity,Snivo Jackpot Bay,Casino,Card,219291,4244,1139.47,477.42,1.0703,0.9214,0.9862,0.419
+mintegral,Wizzo Stack Dash 2,Hypercasual,Puzzle,171551,2207,1130.75,428.48,0.9158,1.0748,0.9843,0.3789
+unity,Wizzo Stack Dash 2,Hypercasual,Puzzle,257559,3208,1129.88,316.11,0.8815,0.9552,0.842,0.2798
+unity,Ploni Merge Harbor Pro,Merge,Puzzle,317903,6088,1128.56,449.18,0.9524,1.0561,1.0059,0.398
+unity,Kivra Sweet Swap Plus,Match-3,Puzzle,153524,3314,1098.99,498.43,1.1367,0.8693,0.9881,0.4535
+applovin,Gremo Candy Rows 2,Match-3,Puzzle,287451,2794,1098.96,162.1,0.6734,0.8895,0.599,0.1475
+unity,Brixo Merge Isles,Merge,Simulation,377236,4326,1090.29,261.6,0.7187,0.9838,0.7071,0.2399
+unity,Orvak Gem Lanes Pro,Match-3,Casual,503544,7575,1081.89,265.92,0.7686,0.921,0.7078,0.2458
+mintegral,Drabo Rope Twist 2,Hypercasual,Casual,208421,3824,1081.85,264.16,0.9427,0.8083,0.762,0.2442
+unity,Brixo Hero Vale,RPG,Adventure,140788,1390,1063.23,336.48,0.8436,0.997,0.8411,0.3165
+unity,Brixo Merge Bakery World,Merge,Casual,141683,1831,1055.0,493.33,0.9782,1.0535,1.0305,0.4676
+mintegral,Snivo Paper Fold Pro,Hypercasual,Sports,129730,1475,1036.49,262.1,0.8965,0.9027,0.8093,0.2529
+mintegral,Snivo Gem Lanes,Match-3,Casual,163357,2887,1028.86,345.74,0.9448,0.8843,0.8355,0.336
+unity,Fablo Tile Burst,Match-3,Casual,341719,7794,1014.28,562.36,1.0361,1.1947,1.2378,0.5544
+mintegral,Gremo Craft Isle Go,Sandbox,Arcade,127569,2371,1012.3,403.94,1.0346,0.9286,0.9607,0.399
+mintegral,Wizzo Burger Boss 2,Tycoon,Strategy,189721,3483,977.46,337.13,0.9805,0.8999,0.8824,0.3449
+mintegral,Drabo Merge Manor,Merge,Puzzle,86886,1255,965.76,578.3,0.977,1.1347,1.1086,0.5988
+applovin,Wizzo Build Bay Saga,Sandbox,Simulation,130019,1826,938.52,201.79,0.971,0.8173,0.7935,0.215
+mintegral,Morvi Hero Vale Plus,RPG,Strategy,204313,4123,938.23,269.69,0.9521,0.8464,0.8059,0.2874
+applovin,Tazzo Gem Lanes Saga,Match-3,Puzzle,186797,1813,934.34,271.47,0.8126,1.0487,0.8522,0.2905
+unity,Morvi Sniper Ops,Shooter,Action,501992,10591,932.21,346.76,0.9433,1.0385,0.9796,0.372
+mintegral,Wizzo Merge Bakery,Merge,Simulation,434968,11621,930.39,469.55,1.2193,0.9802,1.1951,0.5047
+unity,Brixo Slots Palace,Casino,Card,227153,3805,927.1,387.71,0.9019,1.0359,0.9343,0.4182
+unity,Tazzo Candy Rows,Match-3,Puzzle,461819,10425,920.91,317.23,1.0207,0.8632,0.881,0.3445
+applovin,Yulo Blade Saga Deluxe,RPG,Role Playing,328281,6616,918.3,333.46,0.9268,0.987,0.9147,0.3631
+unity,Pexil Jackpot Bay,Casino,Card,226492,3157,918.02,335.07,0.8331,1.1796,0.9828,0.365
+unity,Haxxi Color Sort 2,Hypercasual,Racing,382547,6620,909.1,314.03,0.8229,1.0948,0.9009,0.3454
+unity,Ploni Bingo Night,Casino,Casino,300254,4392,906.81,264.18,0.8726,0.9677,0.8444,0.2913
+mintegral,Wizzo Color Sort Saga,Hypercasual,Puzzle,176500,3589,904.19,290.5,1.0367,0.8607,0.8923,0.3213
+mintegral,Pexil Jackpot Bay,Casino,Card,169940,2513,892.31,341.35,0.8645,1.1499,0.9941,0.3825
+unity,Gremo Merge Harbor Plus,Merge,Casual,117868,1137,891.6,206.19,0.8618,0.9358,0.8065,0.2313
+unity,Drabo Poker Club Story,Casino,Casino,319025,4910,886.1,305.08,0.8662,1.0963,0.9496,0.3443
+mintegral,Lumio Merge Grove,Merge,Simulation,223030,3860,874.58,262.26,0.8997,0.955,0.8592,0.2999
+unity,Quirka Stack Dash,Hypercasual,Puzzle,272946,4196,869.15,267.31,0.8232,1.0999,0.9055,0.3076
+unity,Kivra Merge Grove,Merge,Casual,271780,4715,866.32,274.25,0.8615,1.0347,0.8914,0.3166
+unity,Morvi Paper Fold Saga,Hypercasual,Sports,132728,1516,863.91,209.89,0.8892,0.9128,0.8117,0.243
+mintegral,Talvo Jewel Rows,Match-3,Puzzle,79547,1330,845.27,375.23,1.0381,0.9678,1.0046,0.4439
+applovin,Lumio Poker Club Go,Casino,Casino,149983,2274,845.23,244.84,0.966,0.891,0.8608,0.2897
+mintegral,Pexil Bullet Rush Story,Shooter,Arcade,128494,1739,832.94,240.84,0.8624,1.0557,0.9105,0.2891
+unity,Vexo Sniper Ops,Shooter,Action,354972,9869,832.65,385.63,1.1096,1.0096,1.1203,0.4631
+unity,Quirka Merge Bakery 2,Merge,Casual,259944,3468,832.22,239.55,0.7871,1.1203,0.8818,0.2878
+unity,Vexo Tile Burst Go,Match-3,Casual,122637,1279,825.16,270.56,0.8836,1.0407,0.9196,0.3279
+unity,Haxxi Pixel Town,Sandbox,Simulation,444330,10189,810.21,342.33,1.0033,1.0844,1.0879,0.4225
+mintegral,Ploni Poker Club,Casino,Casino,197962,4052,810.0,448.53,0.9362,1.2702,1.1891,0.5537
+mintegral,Yulo Stack Dash Saga,Hypercasual,Racing,129272,2481,800.72,304.1,0.9904,0.9222,0.9133,0.3798
+mintegral,Gremo Slots Palace,Casino,Casino,274188,5212,797.6,353.34,0.9705,1.1313,1.0979,0.443
+unity,Brixo Hero Vale Go,RPG,Role Playing,148001,2057,780.71,155.15,0.9298,0.7723,0.718,0.1987
+unity,Quirka Color Sort Go,Hypercasual,Puzzle,197982,3694,768.34,170.71,0.9959,0.6996,0.6968,0.2222
+unity,Quirka Merge Manor Story,Merge,Casual,328723,6529,762.93,255.95,0.9671,0.9532,0.9219,0.3355
+mintegral,Zentu Bingo Night Deluxe,Casino,Casino,488831,18223,761.44,383.04,1.2286,0.896,1.1009,0.503
+unity,Wizzo Hero Vale Saga,RPG,Strategy,379019,6231,760.61,145.65,0.8388,0.7536,0.6321,0.1915
+mintegral,Brixo Rune Lords Go,RPG,Strategy,311937,3708,739.1,90.66,0.6983,0.6927,0.4837,0.1227
+unity,Ploni Craft Isle World,Sandbox,Adventure,210402,4480,738.54,378.43,0.9669,1.2211,1.1807,0.5124
+unity,Brixo Squad Fire World,Shooter,Arcade,94032,761,733.93,105.49,0.8898,0.8511,0.7573,0.1437
+unity,Morvi Stack Dash 2,Hypercasual,Puzzle,117831,1428,722.16,145.13,0.9144,0.8335,0.7621,0.201
+mintegral,Zentu Rope Twist,Hypercasual,Puzzle,224586,7228,721.57,397.32,1.1552,1.0253,1.1844,0.5506
+mintegral,Talvo Gun Valley,Shooter,Arcade,93823,2040,719.79,346.77,1.0484,0.9615,1.008,0.4818
+mintegral,Lumio Hotel Empire,Tycoon,Simulation,132936,2566,716.95,279.97,1.0047,0.9537,0.9582,0.3905
+unity,Zentu Rope Twist World,Hypercasual,Racing,192941,3258,679.69,166.88,0.896,0.8732,0.7824,0.2455
+mintegral,Lumio Cube Life,Sandbox,Adventure,193557,4593,671.51,394.95,1.0657,1.1211,1.1948,0.5882
+mintegral,Talvo Slots Palace 2,Casino,Casino,147615,4864,641.26,340.08,1.1653,0.8212,0.9569,0.5303
+unity,Haxxi Merge Isles,Merge,Simulation,308799,4879,637.33,255.3,0.7899,1.3587,1.0732,0.4006
+unity,Tazzo Blade Saga Story,RPG,Role Playing,459582,13386,636.91,270.6,1.1225,0.8553,0.9601,0.4249
+applovin,Drabo Sniper Ops,Shooter,Action,432517,8033,626.56,160.46,0.8086,0.9472,0.7659,0.2561
+unity,Wizzo Color Sort Saga,Hypercasual,Puzzle,107566,2100,612.54,166.72,1.023,0.8272,0.8462,0.2722
+mintegral,Yulo Dragon Oath Saga,RPG,Role Playing,171355,3546,602.5,228.3,0.9383,0.9744,0.9143,0.3789
+mintegral,Quirka Merge Bakery,Merge,Casual,321757,7530,601.67,181.97,1.0222,0.7899,0.8074,0.3024
+unity,Fablo Burger Boss,Tycoon,Casual,247116,3695,596.58,179.73,0.8455,1.0836,0.9162,0.3013
+mintegral,Tazzo Ball Hop,Hypercasual,Casual,262902,7368,593.61,190.74,1.0549,0.7447,0.7856,0.3213
+applovin,Pexil Zombie Strike Pro,Shooter,Action,60780,730,591.6,155.12,0.9711,0.9287,0.9019,0.2622
+unity,Yulo Stack Dash 2,Hypercasual,Racing,181579,3345,581.18,279.59,1.0713,1.0754,1.1522,0.4811
+unity,Wizzo Farm Inc Pro,Tycoon,Strategy,273344,6640,577.47,292.86,1.0099,1.1038,1.1147,0.5071
+unity,Yulo Jewel Rows Deluxe,Match-3,Puzzle,150240,2423,577.33,164.19,0.9453,0.9106,0.8608,0.2844
+applovin,Snivo Paper Fold Go,Hypercasual,Sports,82569,935,574.4,147.18,0.9342,0.9804,0.9159,0.2562
+applovin,Lumio Lucky Reels Saga,Casino,Casino,99192,1200,564.04,113.25,0.897,0.891,0.7993,0.2008
+unity,Brixo Cube Life Saga,Sandbox,Adventure,133699,3031,561.24,251.47,1.0313,1.0366,1.069,0.4481
+unity,Orvak Mine Mogul Story,Tycoon,Casual,180660,2425,560.08,104.2,0.8186,0.8534,0.6987,0.186
+mintegral,Haxxi Jewel Rows 2,Match-3,Puzzle,101629,1752,549.51,273.66,0.97,1.0785,1.0461,0.498
+mintegral,Orvak Sweet Swap Plus,Match-3,Puzzle,114728,2156,543.65,229.98,0.9664,1.1199,1.0823,0.423
+unity,Pexil Stack Dash Pro,Hypercasual,Racing,242238,5264,536.51,130.19,0.9611,0.7765,0.7462,0.2427
+unity,Yulo Paper Fold Go,Hypercasual,Sports,354126,7775,530.91,167.98,0.9338,0.9406,0.8783,0.3164
+unity,Drabo Squad Fire Deluxe,Shooter,Action,163808,2728,516.23,89.8,0.918,0.7353,0.675,0.174
+unity,Wizzo Build Bay Saga,Sandbox,Simulation,100464,1257,508.03,87.25,0.9025,0.8032,0.7248,0.1717
+unity,Yulo Candy Rows Saga,Match-3,Puzzle,328698,7792,503.56,192.81,1.0088,0.9532,0.9616,0.3829
+unity,Wizzo Craft Isle Saga,Sandbox,Arcade,119966,2037,503.25,195.5,0.9844,0.9918,0.9764,0.3885
+mintegral,Wizzo Hero Vale Saga,RPG,Strategy,268488,4763,488.68,105.77,0.8782,0.8091,0.7105,0.2164
+mintegral,Pexil Cube Life World,Sandbox,Simulation,157690,3453,487.8,193.47,0.97,1.1417,1.1075,0.3966
+mintegral,Gremo Merge Manor,Merge,Casual,99432,1826,472.39,190.83,0.9982,0.96,0.9583,0.404
+unity,Haxxi Sniper Ops Go,Shooter,Action,157020,1984,460.81,144.47,0.8903,1.0909,0.9712,0.3135
+mintegral,Fablo Jackpot Bay,Casino,Card,303414,8901,458.97,242.39,1.0654,1.1092,1.1818,0.5281
+unity,Gremo Candy Rows 2,Match-3,Puzzle,141014,1194,456.39,61.02,0.7189,0.9228,0.6634,0.1337
+mintegral,Kivra Farm Inc,Tycoon,Casual,389305,10947,430.18,312.34,1.1,1.4554,1.6009,0.7261
+mintegral,Zentu Zombie Strike,Shooter,Arcade,302949,7526,427.68,217.89,1.0023,1.1957,1.1985,0.5095
+unity,Jumpi Merge Harbor Saga,Merge,Simulation,75276,795,419.2,169.13,0.9,1.1022,0.992,0.4035
+mintegral,Lumio Gem Lanes,Match-3,Puzzle,95309,1415,418.58,114.27,0.9358,0.9232,0.8639,0.273
+mintegral,Lumio Tile Burst Saga,Match-3,Casual,270188,7567,409.71,189.38,1.0337,1.0789,1.1153,0.4622
+mintegral,Tazzo Paper Fold Saga,Hypercasual,Arcade,174836,4748,406.51,186.34,1.0571,1.0343,1.0933,0.4584
+unity,Jumpi Ball Hop Pro,Hypercasual,Arcade,198157,3805,398.04,118.23,0.9065,0.9694,0.8787,0.297
+unity,Drabo Hero Vale,RPG,Role Playing,74099,1423,385.78,172.0,1.0205,0.9818,1.0019,0.4458
+mintegral,Vexo Merge Harbor,Merge,Simulation,127221,2129,379.67,131.94,0.9105,1.0931,0.9953,0.3475
+unity,Gremo Sniper Ops World,Shooter,Action,257328,5936,374.96,139.5,1.0011,0.9686,0.9696,0.372
+mintegral,Haxxi Bingo Night,Casino,Card,98427,1007,374.71,62.92,0.8399,0.8988,0.755,0.1679
+unity,Drabo Sweet Swap,Match-3,Puzzle,244951,4976,354.2,106.22,0.9145,0.9453,0.8645,0.2999
+mintegral,Kivra Candy Rows World,Match-3,Puzzle,121236,1627,350.35,105.35,0.882,1.0889,0.9604,0.3007
+mintegral,Orvak Mine Mogul Story,Tycoon,Casual,78361,1112,347.5,88.22,0.9,0.9626,0.8664,0.2539
+mintegral,Yulo Poker Club,Casino,Casino,191653,5367,344.48,188.54,1.055,1.1708,1.2351,0.5473
+mintegral,Haxxi Sniper Ops Go,Shooter,Action,90276,1305,321.1,159.17,0.9364,1.1465,1.0736,0.4957
+mintegral,Kivra Ball Hop World,Hypercasual,Puzzle,133095,3171,317.58,144.87,0.9805,1.1041,1.0826,0.4562
+mintegral,Zentu Gem Lanes Plus,Match-3,Puzzle,86558,1798,288.45,89.77,0.9811,0.9522,0.9342,0.3112
+mintegral,Haxxi Sweet Swap,Match-3,Casual,107314,2873,286.56,147.71,1.0349,1.1046,1.1432,0.5155
+mintegral,Gremo Merge Grove,Merge,Casual,160992,1852,283.47,65.19,0.7606,1.1027,0.8387,0.23
+mintegral,Vexo Tile Burst Story,Match-3,Casual,47099,842,280.23,86.3,0.9674,0.9532,0.9222,0.308
+mintegral,Ploni Paper Fold World,Hypercasual,Puzzle,85898,1426,275.8,102.39,0.9599,1.0081,0.9677,0.3712
+mintegral,Vexo Rope Twist World,Hypercasual,Casual,102685,2552,258.91,134.57,1.0475,1.05,1.0998,0.5198
+mintegral,Fablo Merge Manor,Merge,Casual,93892,2748,246.5,90.81,1.0567,0.8755,0.9252,0.3684
+mintegral,Fablo Sweet Swap Go,Match-3,Casual,83930,1480,241.28,54.22,0.931,0.9031,0.8408,0.2247
+mintegral,Orvak Ball Hop World,Hypercasual,Racing,102273,1861,236.94,86.23,0.9525,1.0625,1.012,0.3639
+mintegral,Zentu Rune Lords 2,RPG,Role Playing,179572,3434,227.91,113.84,0.9034,1.3598,1.2285,0.4995
+mintegral,Orvak Squad Fire 2,Shooter,Action,78933,737,205.05,46.95,0.7989,1.0346,0.8265,0.229
+mintegral,Yulo Block Lands,Sandbox,Adventure,37060,492,178.4,49.35,0.9577,0.993,0.9511,0.2766
+mintegral,Vexo Zombie Strike 2,Shooter,Arcade,92980,1605,171.39,37.2,0.9332,0.8347,0.7789,0.217
+mintegral,Wizzo Jewel Rows Pro,Match-3,Casual,90605,1671,166.72,39.97,0.9247,0.8895,0.8225,0.2397
+mintegral,Fablo Poker Club,Casino,Casino,125025,2706,158.07,62.29,0.9451,1.1027,1.0421,0.3941
+mintegral,Yulo Candy Rows Saga,Match-3,Puzzle,86730,2295,117.44,42.79,1.0254,0.9689,0.9935,0.3644
+mintegral,Ploni Paper Fold Plus,Hypercasual,Sports,55764,1210,112.01,31.3,0.9821,0.9481,0.9311,0.2794
+mintegral,Wizzo Farm Inc World,Tycoon,Simulation,26236,362,86.2,23.89,0.9607,1.0236,0.9834,0.2771

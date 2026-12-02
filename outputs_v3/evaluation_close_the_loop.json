@@ -1,0 +1,20 @@
+{
+ "briefs": {
+  "rank_agreement": 0.62,
+  "true_median_best_bet": 1.17,
+  "true_median_learning": 1.02,
+  "share_above_average": 0.88
+ },
+ "blocks": {
+  "n": 41,
+  "median_true_quality": 0.63,
+  "share_truly_below_0_85": 1.0,
+  "share_truly_above_average": 0.0,
+  "all_apps_median": 1.0
+ },
+ "swaps": {
+  "campaigns": 26,
+  "share_improved": 0.81,
+  "median_true_gain": 0.174
+ }
+}

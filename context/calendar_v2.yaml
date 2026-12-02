@@ -1,0 +1,14 @@
+# Known calendar for Pilot Rush (dates only - the team knows WHEN, not by how much).
+# The v2 creative model gives each event its own effect and assumes no other market-wide
+# change over time; that assumption is what makes creative fatigue measurable.
+events:
+  - {name: holiday_season, weeks: ["2025-12-01", "2025-12-08"], countries: all}
+  - {name: christmas, weeks: ["2025-12-15", "2025-12-22"], countries: all}
+  - {name: january, weeks: ["2026-01-05", "2026-01-12", "2026-01-19", "2026-01-26"], countries: all}
+  - {name: carnival, weeks: ["2026-02-09", "2026-02-16"], countries: [BR]}
+  - {name: ramadan, weeks: ["2026-02-16", "2026-02-23", "2026-03-02", "2026-03-09", "2026-03-16"], countries: [ID, EG, PK, TR]}
+  - {name: golden_week, weeks: ["2026-04-27", "2026-05-04"], countries: [JP]}
+  - {name: diwali, weeks: ["2026-11-02", "2026-11-09"], countries: [IN]}
+  - {name: pre_black_friday, weeks: ["2026-11-09", "2026-11-16"], countries: all}
+  - {name: black_friday, weeks: ["2026-11-23"], countries: all}
+  - {name: game_update_2_0, from_week: "2026-06-01", countries: all}

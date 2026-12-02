@@ -1,0 +1,9 @@
+# Weeks with known market events (Monday dates), maintained by the UA team.
+# The attribute model gives each listed week its own effect. All other weeks are
+# assumed to have no market-wide shift - this assumption is what makes creative
+# fatigue measurable (see src/attribute_model.py).
+events:
+  - week_start: "2026-06-29"
+    name: "July 4th week"
+  - week_start: "2026-08-24"
+    name: "Back to school"

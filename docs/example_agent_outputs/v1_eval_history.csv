@@ -1,0 +1,4 @@
+timestamp,brief_model,prompt_version,judge_model,mechanism_score,traps_failed,claims,supported,weakly_supported,overgeneralized,unsupported,contradicted,claim_precision,grounding_warnings,brief_input_tokens,context_score
+2026-11-26T13:07:56,claude-sonnet-5-5,,claude-sonnet-5-5,81.0,1,44,22,6,12,2,2,0.568,0,154641,
+2026-11-29T11:36:45,claude-sonnet-5-5,bc3f7e51,claude-sonnet-5-5,69.0,0,21,19,0,0,0,2,0.905,0,178276,
+2026-11-29T11:58:44,claude-sonnet-5-5,7f188ac6,claude-sonnet-5-5,93.5,0,43,40,2,0,1,0,0.953,0,158299,50.0
